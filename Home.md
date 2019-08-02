@@ -19,4 +19,4 @@
 ## 원저작자 및 문의 안내
 - 제작: 정직한네모형
 - 문의 메일: djdft1456@gmail.com
-- 활동 사이트: [UM스토리지](https://haxballusemapstorage.wixsite.com/haxball), [UM카페](https://www.cafe.naver.com/usemapmakerno1), [UM채널](https://www.youtube.com/channel/UC0wGoPrwTGd5jTgayjfmeFA?view_as=subscriber)
+- 활동 사이트: [UM스토리지](https://haxballusemapstorage.wixsite.com/haxball), [UM카페](https://cafe.naver.com/usemapmakerno1), [UM채널](https://www.youtube.com/channel/UC0wGoPrwTGd5jTgayjfmeFA?view_as=subscriber)
