@@ -6,6 +6,7 @@
 예, 아래와 같은 항목들을 준수한다면 누구나 자유롭게 수정이 가능합니다.
 - 원저작자 표기
 - UMUX 버전 표기(예: Based by UMUX 1.0.0)
+> `n.announce(n.info() + '봇방입니다. | 버전: ' + Roomversion + ' (Based by UMUX ' + UXversion + '))`
 # 원저작자 및 문의 안내
 - 제작: 정직한네모형
 - 문의 메일: djdft1455@gmail.com
