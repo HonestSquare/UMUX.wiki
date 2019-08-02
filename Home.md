@@ -7,6 +7,15 @@
 - 원저작자 표기
 - UMUX 버전 표기(예: Based by UMUX 1.0.0)
 > `n.announce(n.info() + '봇방입니다. | 버전: ' + Roomversion + ' (Based by UMUX ' + UXversion + '))`
+
+# 어떤 기능들이 있나요?
+실용적인 기능들을 담아냈습니다.
+[여기를 참고하세요.](https://github.com/HonestSquare/UMUX/wiki/Infomations)
+
+# 버전 및 업데이트 내역
+현재 최신 버전은 1.0 Asan입니다.
+[(자세히 보기)](https://github.com/HonestSquare/UMUX/wiki/News)
+
 # 원저작자 및 문의 안내
 - 제작: 정직한네모형
 - 문의 메일: djdft1455@gmail.com
