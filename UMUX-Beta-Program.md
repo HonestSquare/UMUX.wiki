@@ -12,8 +12,9 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - dev 변수의 값은 항상 true로 설정해놓기
 > var dev = true;
 
-## UMUX 2.0 B
+## 목록
+### UMUX 2.0 B
 준비중입니다.
 
-## UMUX 1.0 A
+### UMUX 1.0 A
 UMBP 미지원 버전입니다.
