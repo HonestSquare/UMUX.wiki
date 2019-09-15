@@ -5,7 +5,7 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 본 베타 프로그램에 참가 및 이용하라면 다음과 같은 조건에 따라야 합니다.
 - 원저작자 표기
 - 수정 후 재배포 금지
-- UMUX 버전 표기(예: Based by UMUX 2.0.0_r1)
+- UMUX 버전 표기(예: Based on UMUX 2.0.0_r1)
 > n.announce(n.info() + '봇방입니다. | 버전: ' + Roomversion + ' (Based by UMUX ' + UXversion + '))
 - UMUX Beta Program임을 확인할 수 있게 방제에도 표기
 > roomName: "[UMBP] 핫휴 3ㄷ3"
