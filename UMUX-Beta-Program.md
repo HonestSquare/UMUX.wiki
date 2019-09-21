@@ -7,8 +7,14 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - 수정 후 재배포 금지
 - UMUX 버전 표기(예: Based on UMUX 2.0.0_r1)
 > n.announce(n.info() + '봇방입니다. | 버전: ' + Roomversion + ' (Based by UMUX ' + UXversion + '))
+
+
 - UMUX Beta Program임을 확인할 수 있게 방제에도 표기
 > roomName: "[UMBP] 핫휴 3ㄷ3"
+
+> roomName: "[UMUX BETA] 핫휴 3ㄷ3"
+
+
 - dev 변수의 값은 항상 true로 설정해놓기
 > var dev = true;
 
