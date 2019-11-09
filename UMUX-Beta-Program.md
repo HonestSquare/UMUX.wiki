@@ -39,3 +39,9 @@ UMBP 미지원 버전입니다.
 - 득점 메시지 개선
 - 보안 개선
 - 가독성 개선
+
+### [Beta 2](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t2))
+릴리즈 날짜: - / 버전: 2.0.0_t2
+
+다음과 같은 기능 추가 및 변동 사항이 있습니다.
+- 
