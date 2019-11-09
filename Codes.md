@@ -22,6 +22,8 @@
 공개방 여부입니다. 
 `true`는 공개방, `false`는 비공개방으로 열립니다.
 기본값은 `true`입니다.
+#### `geo: {"code": string, "lat" : float, "lon" : float}`
+#### `noPlayer: bool`
 
 ### `room.setCustomStadium`
 `room.setCustomStadium(id : map)`
