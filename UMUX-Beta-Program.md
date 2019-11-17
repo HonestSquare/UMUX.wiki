@@ -26,7 +26,7 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 UMBP 미지원 버전입니다.
 
 ## UMUX 2.0 B
-### [Beta 1](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t))
+### [Beta 1](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t1))
 릴리스 날짜: 2019.09.21 / 버전: 2.0.0_t1
 
 다음과 같은 기능 추가 및 변동 사항이 있습니다.
@@ -44,7 +44,7 @@ UMBP 미지원 버전입니다.
 - 보안 개선
 - 가독성 개선
 
-### [Beta 2](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t2))
+### [Beta 2](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t))
 릴리스 날짜: 2019.11.17 / 버전: 2.0.0_t2
 
 다음과 같은 기능 추가 및 변동 사항이 있습니다.
