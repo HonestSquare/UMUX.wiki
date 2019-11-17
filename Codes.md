@@ -1,13 +1,8 @@
 # UMUX 코드 설명
 ## 콘솔창 입출력
 ### 콘솔창 입출력
-#### `log`
-`log(io : bool, msg : string)`
-콘솔창을 입출력하는 메서드입니다.
-`io`가 `true`이면 콘솔창에서 방으로 입력을,
-`false`이면 방에서 콘솔창으로 출력을 합니다.
 #### `c`
-`c(msg: str)`
+`c(msg: string)`
 콘솔창에서 방으로 메시지를 입력하는 메서드입니다.
 
 ##
@@ -47,7 +42,7 @@
 ### `onPlayerLeave`
 `onPlayerLeave(player : PlayerObject)`
 ### `onStadiumChange`
-`onStadiumChange(mapName : str)`
+`onStadiumChange(mapName : string)`
 ### `onPositionReset`
 ### `onPlayerBall`
 ### `onTeamGoal`
@@ -98,12 +93,12 @@
 ### `acess`
 `acess(player : PlayerObject)`
 ### `msgCommand`
-`msgCommand(msg : str)`
+`msgCommand(msg : string)`
 ### `alterMsg`
 ### `ruleCommand`
-`ruleCommand(msg : str)`
+`ruleCommand(msg : string)`
 ### `anounce`
-`anounce(msg : str, target : playerid, color : color, style : int, sound : int)`
+`anounce(msg : string, target : playerid, color : color, style : int, sound : int)`
 ### `getColor`
 `getColor(color : color)`
 ### `getStyle`
@@ -112,46 +107,46 @@
 ## ChatSystem 클래스
 ### `getFace`
 ### `onPlayerChat`
-`onPlayerChat(player : PlayerObject, msg : str)`
+`onPlayerChat(player : PlayerObject, msg : string)`
 ### `filterWords`
-`filterWords(player : PlayerObject, msg : str)`
+`filterWords(player : PlayerObject, msg : string)`
 ### `send`
-`send(player : PlayerObject, msg : str, chatPublic : bool)`
+`send(player : PlayerObject, msg : string, chatPublic : bool)`
 ### `alltoChat`
-`alltoChat(player : PlayerObject, msg : str, type : bool)`
+`alltoChat(player : PlayerObject, msg : string, type : bool)`
 ### `whisperChat`
-`whisperChat(player : PlayerObject, msg : str)`
+`whisperChat(player : PlayerObject, msg : string)`
 ### `teamChat`
-`teamChat(player : PlayerObject, msg : str)`
+`teamChat(player : PlayerObject, msg : string)`
 ### `allChat`
-`allChat(player : PlayerObject, msg : str)`
+`allChat(player : PlayerObject, msg : string)`
 ##
 ## Commands 클래스
 ### `plaster`
 `plaster(player : PlayerObject)`
 ### `comHelp`
-`comHelp(player : PlayerObject, msg : str)`
+`comHelp(player : PlayerObject, msg : string)`
 ### `botHelp`
-`botHelp(player : PlayerObject, msg : str)`
+`botHelp(player : PlayerObject, msg : string)`
 ### `chatHelp`
-`chatHelp(player : PlayerObject, msg : str)`
+`chatHelp(player : PlayerObject, msg : string)`
 ### `mapHelp`
-`mapHelp(player : PlayerObject, msg : str)`
+`mapHelp(player : PlayerObject, msg : string)`
 ### `etcHelp`
-`etcHelp(player : PlayerObject, msg : str)`
+`etcHelp(player : PlayerObject, msg : string)`
 ### `recommendCom`
-`recommendCom(kind : str, commands : str)`
+`recommendCom(kind : string, commands : string)`
 ### `helpJoinP`
 `helpJoinP(player : PlayerObject)`
 ### `helpJoinA`
 ### `helpScore`
 `helpScore(player : PlayerObject)`
 ### `helpMaps`
-`helpMaps(player : PlayerObject, msg : str)`
+`helpMaps(player : PlayerObject, msg : string)`
 ### `infoRoom`
-`infoRoom(player : PlayerObject, msg : str)`
+`infoRoom(player : PlayerObject, msg : string)`
 ### `setJoinPlayer`
-`setJoinPlayer(includedTeam : TeamID, toTeam : TeamID, name : str, id : int)`
+`setJoinPlayer(includedTeam : TeamID, toTeam : TeamID, name : string, id : int)`
 ### `setJoinSpec`
 `setJoinSpec(player : PlayerObject)`
 ### `setJoinRed`
@@ -169,7 +164,7 @@
 `getIdofPlayer(player : PlayerObject)`
 ### `getNumbersFun`
 ### `getMarks`
-`getMarks(pub : bool, player : PlayerObject, fmsg : str, lmsg : str)`
+`getMarks(pub : bool, player : PlayerObject, fmsg : string, lmsg : string)`
 ### `getTeamofPlayer`
 `getTeamofPlayer(player : PlayerObject)`
 ### `updatePlayers`
@@ -178,7 +173,7 @@
 ### `checkMarks`
 `checkMarks(player : PlayerObject)`
 ### `setAvatar`
-`setAvatar(player : PlayerObject, msg : str)`
+`setAvatar(player : PlayerObject, msg : string)`
 ##
 ## TimeManager 클래스
 ### `getDate`
@@ -191,5 +186,14 @@
 ### `updateTime`
 ### `showTime`
 ##
+## IoSystem 클래스
+### `log`
+`log(io : bool, msg : string)`
+콘솔창을 입출력하는 메서드입니다.
+`io`가 `true`이면 콘솔창에서 방으로 입력을,
+`false`이면 방에서 콘솔창으로 출력을 합니다.
+### `setLine`
+`setLine(amount : string, line : int)`
+
 ## 기타
 ### `var commands`
