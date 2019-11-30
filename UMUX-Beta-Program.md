@@ -58,3 +58,6 @@ UMBP 미지원 버전입니다.
 - 도움말 가독성 개선
 - 코드 가독성 개선
 - 보안 개선
+
+### [Beta 3](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t3))
+릴리스 날짜: - / 버전: 2.0.0_t3
