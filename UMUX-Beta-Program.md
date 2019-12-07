@@ -71,3 +71,6 @@ UMBP 미지원 버전입니다.
 - 득점 메시지 가독성 개선 
 - 로그 메시지 가독성 개선
 - 간간히 퇴장 기록이 남지 않았던 문제 개선
+
+### [Beta 4](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t4))
+릴리스 날짜: - / 버전: 2.0.0_t4
