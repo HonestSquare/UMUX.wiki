@@ -21,6 +21,10 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - dev 변수의 값은 항상 true로 설정해두기
 > var dev = true;
 
+
+그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/LICENCE) 확인하십시오.
+
+
 # 목록
 ## UMUX 1.0 A
 UMBP 미지원 버전입니다.
