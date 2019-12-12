@@ -22,7 +22,7 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 > var dev = true;
 
 
-그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/LICENCE) 확인하십시오.
+그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/blob/master/LICENCE) 확인하십시오.
 
 
 # 목록
