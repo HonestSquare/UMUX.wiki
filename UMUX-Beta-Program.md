@@ -63,7 +63,7 @@ UMBP 미지원 버전입니다.
 - 코드 가독성 개선
 - 보안 개선
 
-### [Beta 3](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t))
+### [Beta 3](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t3))
 릴리스 날짜: 2019.11.30 / 버전: 2.0.0_t3
 
 다음과 같은 기능 추가 및 변동 사항이 있습니다.
@@ -76,8 +76,8 @@ UMBP 미지원 버전입니다.
 - 로그 메시지 가독성 개선
 - 간간히 퇴장 기록이 남지 않았던 문제 개선
 
-### [Beta 4](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t4))
-릴리스 날짜: - / 버전: 2.0.0_t4
+### [Beta 4](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t))
+릴리스 날짜: 2019.12.12 / 버전: 2.0.0_t4
 
 다음과 같은 기능 추가 및 변동 사항이 있습니다.
 - 플레이어 공용 아이디 시스템 추가
