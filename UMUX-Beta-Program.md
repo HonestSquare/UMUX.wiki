@@ -88,3 +88,8 @@ UMBP 미지원 버전입니다.
 - 날짜 표시 형식 개선
 - 로그 메시지 가독성 개선
 - 코드 가독성 개선
+
+### [Beta 5](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t5))
+릴리스 날짜: - / 버전: 2.0.0_t5
+
+다음과 같은 기능 추가 및 변동 사항이 있습니다.
