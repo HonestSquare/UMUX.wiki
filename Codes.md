@@ -155,7 +155,7 @@
 ### `sendTeamChat`
 `sendTeamChat(player : PlayerObject, msg : string, type : bool)`
 ### `sendMsg`
-### `setallChat`
+### `setAllChat`
 `setAllChat(player : PlayerObject, msg : string)`
 ### `setWhisperChat`
 `setWhisperChat(player : PlayerObject, msg : string)`
