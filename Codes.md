@@ -1,5 +1,5 @@
 # UMUX 코드 해설
-본 내용은 2.0.0을 기준으로 작성하였습니다.
+본 내용은 2.0 Busan을 기반으로 작성하였습니다.
 ## 콘솔창 입출력
 ### 콘솔창 입출력
 #### `c`
@@ -33,10 +33,15 @@
 `ROOM.setTimeLimit(id : ScoresObject)`
 
 ## GameManger 클래스
-### `gameStats`
-### `error`
-### `ballPos`
-### `stateRecording`
+최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+
+게임 속 이벤트 제어를 담당하는 클래스입니다.
+### `gameStats : int`
+### `error : bool`
+### `ballPos : vector2`
+* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 6(2.0.1)
+* 공의 좌표를 저장하는 변수입니다.
+### `stateRecording : bool`
 ### `onGameStart`
 ### `onGameTick`
 ### `onGameStop`
@@ -57,21 +62,24 @@
 ### `onTeamVictory`
 `onTeamVictory(scores : ScoresObject)`
 ### `onRoomLink`
-`onTeamVictory(scores : ScoresObject)`
+`onRoomLink(address : string)`
+* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+* 서버 가동 직후 링크가 생성될 시점에 호출되는 함수입니다.
 ### `onKickRateLimitSet`
-`onTeamVictory(scores : ScoresObject)`
+`onKickRateLimitSet(min : int, rate : int, brust : int, player : PlayerObject)`
 ### `getBallPosX`
-`onTeamVictory(scores : ScoresObject)`
+* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 6(2.0.1)
 ### `getBallPosY`
-`onTeamVictory(scores : ScoresObject)`
+* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 6(2.0.1)
 ### `getBallPosition`
-`onTeamVictory(scores : ScoresObject)`
+* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 6(2.0.1)
 ### `startRecording`
-`onTeamVictory(scores : ScoresObject)`
 ### `stopRecording`
-`onTeamVictory(scores : ScoresObject)`
 ##
 ## Administration 클래스
+최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+
+방 운영과 직결되는 관리 클래스입니다.
 ### `kicked`
 ### `dynamicAdmin`
 ### `teamsLock`
@@ -112,6 +120,9 @@
 ### `unPause`
 ##
 ## Notice 클래스
+최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+
+알림 및 메시지를 관리하는 클래스입니다.
 ### `devCheck`
 `devCheck(player : PlayerObject)`
 ### `info`
@@ -136,6 +147,9 @@
 `getStyle(style : int)`
 ##
 ## ChatSystem 클래스
+최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+
+채팅 시스템에 관련된 클래스입니다.
 ### `face`
 ### `ffWords`
 ### `fWords`
@@ -164,6 +178,9 @@
 ### `setChatMode`
 ##
 ## Commands 클래스
+최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+
+명령어 동작을 담당하는 클래스입니다.
 ### `recommendCom`
 `recommendCom(kind : string, commands : string)`
 ### `plaster`
@@ -208,6 +225,9 @@
 `loadMap(player : PlayerObject, mapId : int)`
 ##
 ## Player 클래스
+최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+
+게임 플레이어와 관련된 클래스입니다.
 ### `mark`
 ### `superBlacklist`
 ### `blacklist`
@@ -239,7 +259,16 @@
 ### `deleteSleppPlayer`
 ### `resetAvatar`
 ##
+## Scores 클래스
+최소 지원 레벨: 7(2.1.0) | 권장 지원 레벨: 7(2.1.0)
+
+랭킹 및 전적 시스템의 작동 기반 클래스입니다.
+
+##
 ## TimeManager 클래스
+최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+
+날짜 및 시간과 관련된 클래스입니다.
 ### `getDate`
 ### `updateTimsg`
 ### `showDate`
@@ -257,6 +286,9 @@
 ### `showNomarlTime`
 ##
 ## IoSystem 클래스
+최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+
+내부 시스템 또는 서버 초기화를 담당하는 클래스입니다.
 ### `initialized`
 ### `VersionRoom`
 ### `VersionUMUX`
