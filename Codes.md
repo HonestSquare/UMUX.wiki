@@ -64,7 +64,7 @@
 ### `onRoomLink`
 `onRoomLink(address : string)`
 * 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
-* 서버 가동 직후 링크가 생성될 시점에 호출되는 함수입니다.
+* 서버 가동 직후 링크가 생성될 시점에 호출되는 메서드입니다.
 ### `onKickRateLimitSet`
 `onKickRateLimitSet(min : int, rate : int, brust : int, player : PlayerObject)`
 ### `getBallPosX`
@@ -90,7 +90,15 @@
 ### `onPlayerKicked`
 ### `adminHelp`
 ### `addBlacklist`
+`addBlacklist(name : string)`
+
+* 블랙리스트를 등록하는 메서드입니다.
+* `name`의 인자값은 플레이어의 닉네임입니다.
 ### `addSuperBlacklist`
+`addSuperBlacklist(PublicId : int)`
+
+* 슈퍼 블랙리스트를 등록하는 메서드입니다.
+* `PublicId`의 인자값은 플레이어의 공용 ID입니다.
 ### `getAdminstats`
 ### `getMute`
 ### `setAdmin`
