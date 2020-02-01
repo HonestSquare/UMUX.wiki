@@ -204,13 +204,20 @@
 `filterWords(player : PlayerObject, msg : string)`
 ### `sendAllChat`
 `sendAllChat(player : PlayerObject, msg : string)`
+* 전체 채팅을 출력하는 메서드입니다.
 ### `sendHideChat`
 `sendHideChat(player : PlayerObject, msg : string, type : bool)`
 ### `sendWhisperChat`
 `sendWhisperChat(player : PlayerObject, msg : string, type : bool)`
+* 귓속말 채팅을 출력하는 메서드입니다.
 ### `sendTeamChat`
 `sendTeamChat(player : PlayerObject, msg : string, type : bool)`
+* 팀 채팅을 출력하는 메서드입니다.
 ### `sendMsg`
+`sendMsg(msg : string, target : int)`
+* 일반 메시지를 출력하는 메서드입니다.
+* `target`은 플레이어의 공용 ID입니다.
+* `NOPLAYER`의 값이 `true`이면 일반 메시지가 아닌 `Notice` 클래스의 `announce` 메서드로 출력됩니다.
 ### `setAllChat`
 `setAllChat(player : PlayerObject, msg : string)`
 ### `setWhisperChat`
@@ -218,6 +225,10 @@
 ### `setTeamChat`
 `setTeamChat(player : PlayerObject, msg : string)`
 ### `setChatMode`
+- API 레벨 6(2.0.1) 이전: `setTeamChat(player : PlayerObject, msg : string)`
+- API 레벨 7(2.1.0) 이후: `setTeamChat(player : int, msg : string)`
+
+* 채팅 모드를 설정하는 메서드입니다.
 ##
 ## Commands 클래스
 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
