@@ -26,9 +26,9 @@
 * 기본값은 `true`입니다.
 
 #### `ROOM.setCustomStadium`
-`ROOM.setCustomStadium(id : map)`
+`ROOM.setCustomStadium(id : maps)`
 * 봇방 기본 유즈맵입니다.
-* 기본값은 `map[0]`입니다.
+* 기본값은 `maps[0]`입니다.
 #### `ROOM.setScoreLimit`
 `ROOM.setScoreLimit(id : ScoresObject)`
 #### `ROOM.setTimeLimit`
@@ -362,3 +362,7 @@
 
 ## 기타
 ### `var commands`
+### `const maps`
+`maps = []stadiumObject`
+### `const mapsName`
+`mapsName = []string`
