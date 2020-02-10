@@ -359,43 +359,94 @@
 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
 
 채팅 시스템에 관련된 클래스입니다.
-### `face`
-### `ffWords`
-### `fWords`
+
+### `face : []string`
+
+### `ffWords : []string`
+* 강제 퇴장을 취할 수 있는 필러팅 단어입니다.
+
+### `fWords : []string`
+* 필터링 단어입니다.
+
 ### `getChatMode`
+`getChatMode(player: PlayerObject)`
+* 플레이어의 채팅 모드를 구하는 메서드입니다.
+
 ### `getFace`
+`getFace(emoji : face, name : string)`
+
 ### `getSpace`
+`getSpace(string : string)`
+
 ### `onPlayerChat`
 `onPlayerChat(player : PlayerObject, msg : string)`
+* 플레이어가 채팅 메시지를 보낼 때 실행하는 메서드입니다.
+* API 레벨 6(2.0.1) 이후에는 한 시간 간격으로 영구 퇴장 명단을 초기화합니다.
+* 명령어 입력을 감지하고 처리합니다.
+* 다중 접속자 경고창을 출력합니다.
+* 70자 내외 글자수 제한이 있습니다.
+
 ### `filterWords`
 `filterWords(player : PlayerObject, msg : string)`
+* 단어를 필터링 하는 메서드입니다.
+* `ffWords`의 값이 감지되면 해당 플레이어를 강제 퇴장합니다.
+* `fWords`의 값이 감지되면 경고 알림창을 출력합니다.
+* 필터링이 되지 않으면 `true` 값을 반환합니다.
+
 ### `sendAllChat`
 `sendAllChat(player : PlayerObject, msg : string)`
 * 전체 채팅을 출력하는 메서드입니다.
+* 단어를 필터링 하기 위해 `filterWords()`를 호출합니다.
+* 채금자의 채팅은 호출을 중단하고 `false` 값을 반환합니다.
+* 플레이어의 채팅 모드에 따라 채팅 메시지에서 도움말을 추가합니다.
+
 ### `sendHideChat`
 `sendHideChat(player : PlayerObject, msg : string, type : bool)`
+
 ### `sendWhisperChat`
-`sendWhisperChat(player : PlayerObject, msg : string, type : bool)`
+`sendWhisperChat(toPlayer : int, fromPlayer : int, msg : string)`
 * 귓속말 채팅을 출력하는 메서드입니다.
+* `toPlayer`는 귓속말 채팅을 전달받는 플레이어의 공용 ID입니다.
+* `fromPlayer`는 귓속말 채팅을 전달하는 플레이어의 공용 ID입니다.
+* 단어를 필터링 하기 위해 `filterWords()`를 호출합니다.
+
 ### `sendTeamChat`
-`sendTeamChat(player : PlayerObject, msg : string, type : bool)`
+`sendTeamChat(team : int, player : int, msg : string)`
 * 팀 채팅을 출력하는 메서드입니다.
+* 단어를 필터링 하기 위해 `filterWords()`를 호출합니다.
+* 채금자의 채팅은 호출을 중단하고 `false` 값을 반환합니다.
+* 플레이어의 채팅 모드에 따라 채팅 메시지에서 도움말을 추가합니다.
+
 ### `sendMsg`
 `sendMsg(msg : string, target : int)`
 * 일반 메시지를 출력하는 메서드입니다.
 * `target`은 플레이어의 공용 ID입니다.
 * `NOPLAYER`의 값이 `true`이면 일반 메시지가 아닌 `Notice` 클래스의 `announce` 메서드로 출력됩니다.
+
 ### `setAllChat`
 `setAllChat(player : PlayerObject, msg : string)`
+
+* 전체 채팅 명령어를 처리하는 메서드입니다.
+* 50자 내외 글자수 제한이 있습니다.
+
 ### `setWhisperChat`
 `setWhisperChat(player : PlayerObject, msg : string)`
+
+* 귓속말 채팅 명령어를 처리하는 메서드입니다.
+* 70자 내외 글자수 제한이 있습니다.
+
 ### `setTeamChat`
 `setTeamChat(player : PlayerObject, msg : string)`
+
+* 팀 채팅 명령어를 처리하는 메서드입니다.
+* 50자 내외 글자수 제한이 있습니다.
+
 ### `setChatMode`
 - API 레벨 6(2.0.1) 이전: `setTeamChat(player : PlayerObject, msg : string)`
 - API 레벨 7(2.1.0) 이후: `setTeamChat(player : int, msg : string)`
 
 * 채팅 모드를 설정하는 메서드입니다.
+
 ##
 ## Commands 클래스
 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
@@ -515,16 +566,19 @@
 ### `SecurityPatchLevel`
 ### `log`
 `log(io : bool, msg : string)`
-콘솔창을 입출력하는 메서드입니다.
-`io`가 `true`이면 콘솔창에서 방으로 입력을,
-`false`이면 방에서 콘솔창으로 출력을 합니다.
+* 콘솔창을 입출력하는 메서드입니다.
+* `io`의 값이 `true`이면 콘솔창에서 방으로 입력합니다.
+* `io`의 값이`false`이면 방에서 콘솔창으로 출력합니다.
+
 ### `getInit`
 ### `getVersionRoom`
 ### `getVersionUMUX`
 ### `getSecurityPatchLevel`
 ### `setInit`
+
 ### `setLine`
 `setLine(amount : string, line : int)`
+
 ### `showInfo`
 
 ## 기타
