@@ -326,17 +326,34 @@
 ### `unlocked`
 ### `acess`
 `acess(player : PlayerObject)`
+
 ### `msgCommand`
 `msgCommand(msg : string)`
+
 ### `alterMsg`
+`alterMsg(player : PlayerObject)`
+* 욕설이 감지되면 메시지를 출력하는 메서드입니다.
+
 ### `ruleCommand`
 `ruleCommand(msg : string)`
+
 ### `anounce`
 `anounce(msg : string, target : playerid, color : color, style : int, sound : int)`
+* 알림 메시지 함수입니다.
+* `getColor()`를 호출합니다.
+* `getStyle()`을 호출합니다.
+
 ### `getColor`
 `getColor(color : color)`
+* 알림 메시지의 글꼴 색상을 지정합니다.
+* `color`가 조건문 외의 값을 가지면 "0xFFFFFF"로 반환합니다.
+
 ### `getStyle`
-`getStyle(style : int)`
+- API 레벨 5(2.0.0) 이전: `getStyle(style : int)`
+- API 레벨 6(2.0.1) 이후: `getStyle(style : int | string)`
+* 알림 메시지의 글꼴 형식을 지정합니다.
+* API 레벨 6(2.0.1) 이후에는 문자열을 `style`의 인자값으로 전달할 수 있습니다.
+
 ##
 ## ChatSystem 클래스
 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
