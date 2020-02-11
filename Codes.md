@@ -22,7 +22,7 @@
 #### `NOPLAYER : bool`
 방장 표식 여부입니다. 
 * `true`는 공개, `false`는 비공개로 열립니다.
-* 'false'일 경우 `ChatSystem` 클래스의 일부 메서드 사용에 제약을 받게 됩니다.
+* `false`일 경우 `ChatSystem` 클래스의 일부 메서드 사용에 제약을 받게 됩니다.
 * 기본값은 `true`입니다.
 
 #### `ROOM.setCustomStadium`
@@ -270,7 +270,7 @@
 ### `updateAdmins`
 `updateAdmins(player: PlayerObject)`
 * 권한 갱신을 처리하는 메서드입니다.
-* `dynamic`의 값이 `true'이면 작동됩니다.
+* `dynamic`의 값이 `true`이면 작동됩니다.
 * 권한을 가진 플레이어가 없을 때, ID가 제일 낮은 플레이어가 권한을 가집니다.
 * 권한을 가진 플레이어가 없을 때, ID가 제일 낮은 플레이어가 블랙리스트이면 보조 권한을 가집니다.
 
@@ -454,46 +454,148 @@
 명령어 동작을 담당하는 클래스입니다.
 ### `recommendCom`
 `recommendCom(kind : string, commands : string)`
+
 ### `plaster`
 `plaster(player : PlayerObject)`
+* 도배방지문자를 출력하는 메서드입니다.
+* 플레이어의 권한 또는 보조 권한이 없으면 `comHelp()`를 호출합니다.
+
 ### `comHelp`
 `comHelp(player : PlayerObject, msg : string)`
+* 종합 도움말을 출력하는 메서드입니다.
+* 권한 여부에 따라 출력 내용의 차이가 있습니다.
+
 ### `botHelp`
 `botHelp(player : PlayerObject, msg : string)`
+* 봇방 도움말을 출력하는 메서드입니다.
+* 권한 여부에 따라 출력 내용의 차이가 있습니다.
+
 ### `chatHelp`
 `chatHelp(player : PlayerObject, msg : string)`
+* 채팅 도움말을 출력하는 메서드입니다.
+* 권한 여부에 따라 출력 내용의 차이가 있습니다.
+
 ### `mapHelp`
 `mapHelp(player : PlayerObject, msg : string)`
+* 봇방 도움말을 출력하는 메서드입니다.
+* 권한 여부에 따라 출력 내용의 차이가 있습니다.
+
 ### `helpJoinP`
 `helpJoinP(player : PlayerObject)`
+* 참가 도움말을 출력하는 메서드입니다.
+
 ### `helpJoinA`
+`helpJoinA(player : PlayerObject)`
+* 참가 도움말을 출력하는 메서드입니다.
+* 공용으로 출력됩니다.
+
 ### `scoreHelp`
 `scoreHelp(player : PlayerObject)`
+* 랭크 도움말을 출력하는 메서드입니다.
+* 권한 여부에 따라 출력 내용의 차이가 있습니다.
+
 ### `etcHelp`
 `etcHelp(player : PlayerObject, msg : string)`
+* 기타 도움말을 출력하는 메서드입니다.
+* 권한 여부에 따라 출력 내용의 차이가 있습니다.
+
 ### `qE_Chat`
+`qE_Chat(player : PlayerObject)`
+* 귓속말 채팅의 상세 도움말을 출력하는 메서드입니다.
+
 ### `qT_Chat`
+`qT_Chat(player : PlayerObject)`
+* 팀 채팅의 상세 도움말을 출력하는 메서드입니다.
+
 ### `qMark`
+`qMark(player : PlayerObject)`
+* 채팅 마크의 상세 도움말을 출력하는 메서드입니다.
+
 ### `qChatmode`
+`qChatmode(player : PlayerObject)`
+* 채팅 모드의 상세 도움말을 출력하는 메서드입니다.
+
+### `qScore`
+`qScore(player : PlayerObject)`
+* 최소 지원 레벨: 6(2.0.1) | 권장 지원 레벨: 7(2.1.0)
+* 점수 정보의 상세 도움말을 출력하는 메서드입니다.
+
 ### `infoRoom`
+`infoRoom(player : PlayerObject, msg : string)`
+* 방 상세 정보를 출력하는 메서드입니다.
+* UMUX 기반임을 표시해야 합니다.
+* 릴리스 날짜는 최신 업데이트 날짜와 동일합니다.
+
 ### `infoPlayers`
+`infoPlayers(player : PlayerObject)`
+* 모든 플레이어의 간단 정보를 나열한 목록을 출력하는 메서드입니다.
+
 ### `infoMaps`
 `infoMaps(player : PlayerObject, msg : string)`
+* 내장된 맵의 상세 정보를 나열한 목록을 출력하는 메서드입니다.
+* API 레벨 6(2.0.1) 이전에는 최대 50개까지 출력할 수 있습니다.
+* API 레벨 7(2.1.0) 이후에는 내장 맵의 개수에 따라 유동적으로 출력됩니다.
+
+### `infoScore`
+`infoScore(player : PlayerObject, msg : string)`
+* 최소 지원 레벨: 7(2.1.0) | 권장 지원 레벨: 7(2.1.0)
+* 플레이어의 전적을 출력하는 메서드입니다.
+* `index`의 값이 조건 내에서 유효하면 해당 값에 맞는 개인 ID를 가진 플레이어의 정보가 출력됩니다.
+
+### `infoRanking`
+`infoRanking(player : PlayerObject, msg : string)`
+* 최소 지원 레벨: 7(2.1.0) | 권장 지원 레벨: 7(2.1.0)
+* 플레이어의 랭킹 정보를 출력하는 메서드입니다.
+* `index`의 값이 조건 내에서 유효하면 해당 값에 맞는 개인 ID를 가진 플레이어의 정보가 출력됩니다.
+
 ### `setChatMode`
+`setChatMode(player : PlayerObject, msg : string)`
+* 채팅 모드 설정 명령어를 처리하는 메서드입니다.
+
 ### `setClearBans`
+`setClearBans(player : PlayerObject)`
+* 영구 퇴장 명단 초기화 명령어를 처리하는 메서드입니다.
+
 ### `setJoinPlayer`
 `setJoinPlayer(includedTeam : TeamID, toTeam : TeamID, name : string, id : int)`
+* 플레이어 투입 명령어를 처리하는 메서드입니다.
+* 플레이어의 권한 또는 보조 권한이 있으면 다른 플레이어의 개별 투입이 가능합니다.
+* `Administration` 클래스의 `teamsLock`의 값이 `true`로 되어있으면 호출을 중단합니다.
+* `Player` 클래스의 `members`의 `asleep`의 값이 `true`로 되어있으면 호출을 중단합니다.
+
 ### `setJoinSpec`
-`setJoinSpec(player : PlayerObject)`
+`setJoinSpec(player : PlayerObject, msg : string)`
+* 관중석 이동 명령어를 처리하는 메서드입니다.
+
 ### `setJoinRed`
-`setJoinRed(player : PlayerObject)`
+`setJoinRed(player : PlayerObject, msg : string)`
+* 레드팀 이동 명령어를 처리하는 메서드입니다.
+
 ### `setJoinBlue`
-`setJoinBlue(player : PlayerObject)`
+`setJoinBlue(player : PlayerObject, msg : string)`
+* 블루팀 이동 명령어를 처리하는 메서드입니다.
+
 ### `setMute`
+`infoRanking(player : PlayerObject, msg : string)`
+* 채팅 금지 명령어를 처리하는 메서드입니다.
+* 플레이어 인원이 1명 이하(1명 포함)이면 호출을 거부합니다.
+* `dId`의 값이 호출자의 개인 ID와 동일하면 호출을 거부합니다.
+
 ### `setSleep`
+`setSleep(player : PlayerObject)`
+* 장기 대기열 등록 명령어를 처리하는 메서드입니다.
+
 ### `setRecording`
+`setRecording(player : PlayerObject)`
+
 ### `loadMap`
-`loadMap(player : PlayerObject, mapId : int)`
+- API 레벨 6(2.0.1) 이전: `loadMap(player : PlayerObject, mapId : string)`
+- API 레벨 7(2.1.0) 이후: `loadMap(player : PlayerObject, msg : string)`
+
+* 내장 맵 로드 명령어를 처리하는 메서드입니다.
+* API 레벨 6(2.0.0) 이전에는 맵 ID를 1부터 12까지의 값만 인식됩니다.
+* API 레벨 7(2.0.1) 이후에는 맵 ID를 내장 맵의 개수에 따라 유동적으로 인식됩니다.
+
 ##
 ## Player 클래스
 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
