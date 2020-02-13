@@ -601,15 +601,38 @@
 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
 
 게임 플레이어와 관련된 클래스입니다.
-### `mark`
-### `superBlacklist`
-### `blacklist`
-### `cntPlayers`
-### `members`
-### `network`
-### `afkList`
+### `mark : []string`
+* 채팅 마크입니다.
+
+### `superBlacklist : []int`
+* 슈퍼 블랙리스트 명단입니다.
+
+### `blacklist : []int`
+* 블랙리스트 명단입니다.
+
+### `cntPlayers : int`
+* 접속 중인 플레이어의 인원입니다.
+
+### `members : []PlayerObject`
+* 개별 플레이어 객체의 구조체입니다.
+
+### `network : []string`
+* 플레이어의 공용 네트워크입니다.
+
+### `address : []int`
+* 플레이어의 공용 주소입니다.
+
+### `afkList : []int`
+* 장기 대기 플레이어 명단(자동)입니다.
+
 ### `onPlayerTeamChange`
+`onPlayerTeamChange(player: PlayerObject, byPlayer: PlayerObject)`
+* 팀이 교체될 때 실행하는 메서드입니다.
+* `Administration` 클래스의 `hostLock`의 값에 따라 방장의 팀 이동에 영향을 받습니다.
+* `members`의 `asleep` 값에 따라 개별 플레이어의 팀 이동에 영향을 받습니다.
+
 ### `onPlayerActivity`
+
 ### `initMember`
 ### `getLocalId`
 ### `getPublicId`
