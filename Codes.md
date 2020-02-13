@@ -632,28 +632,87 @@
 * `members`의 `asleep` 값에 따라 개별 플레이어의 팀 이동에 영향을 받습니다.
 
 ### `onPlayerActivity`
+`onPlayerActivity(player: PlayerObject)`
 
 ### `initMember`
+`initMember(data : PlayerObject)`
+* `members` 객체를 초기화하는 메서드입니다.
+
 ### `getLocalId`
+`getLocalId(Publicid : int)`
+* 플레이어의 개인 ID를 구하는 메서드입니다.
+* `Publicid`의 값은 공용 ID입니다.
+
 ### `getPublicId`
+`getPublicId(Privateid : int)`
+* 플레이어의 공용 ID를 구하는 메서드입니다.
+* `Privateid`의 값은 개인 ID입니다.
+
 ### `getPosX`
 ### `getPosY`
 ### `getPosition`
 ### `getAddress`
+`getAddress(searchId : int)`
+* 플레이어의 공용 주소를 구하는 메서드입니다.
+
 ### `getNetwork`
+`getNetwork(searchId : int)`
+* 플레이어의 공용 네트워크를 구하는 메서드입니다.
+
 ### `setAvatar`
+`setAvatar(player : PlayerObject, msg : string)`
+* 플레이어의 등번호를 지정하는 메서드입니다.
+
 ### `setSleep`
+`setSleep(player : PlayerObject, sleep : bool)`
+* 장기 대기 플레이어를 설정하는 메서드입니다.
+* `sleep`의 값이 `true`이면 장기 플레이어 명단에서 추가합니다.
+* `sleep`의 값이 `false`이면 장기 플레이어 명단에서 제거합니다.
+
 ### `setTeam`
+`setTeam(id : int, team : int)`
+* 플레이어의 팀을 지정하는 메서드입니다.
+
 ### `setX`
 ### `setY`
 ### `setAddress`
+`setAddress(player : int, address : int)`
+* 플레이어의 공용 주소를 지정하는 메서드입니다.
+
+### `setNetwork`
+`setNetwork(player : int, address : int)`
+* 플레이어의 공용 네트워크를 지정하는 메서드입니다.
+
 ### `setSleepPlayer`
+`setSleepPlayer(player : PlayerObject)`
+* 장기 대기 플레이어를 등록하는 메서드입니다.
+
 ### `updateMarks`
+* 플레이어의 채팅 마크를 갱신하는 메서드입니다.
+
 ### `updatePlayers`
+`updatePlayers(player : PlayerObject)`
+* 플레이어의 개인 ID를 갱신하는 메서드입니다.
+* `members`의 값을 제어합니다.
+
 ### `checkMarks`
+`checkMarks(player : PlayerObject, type : int)`
+* 플레이어의 채팅 마크를 확인하는 메서드입니다.
+* 팀 채팅일 경우, 팀별로 감지합니다.
+
 ### `clearMember`
+`clearMember(data : PlayerObject)`
+* `members` 객체를 지우는 메서드입니다.
+
 ### `deleteSleppPlayer`
+`deleteSleppPlayer(player : PlayerObject)`
+* 장기 대기열 플레이어를 제거하는 메서드입니다.
+
 ### `resetAvatar`
+`resetAvatar(player : PlayerObject)`
+* 플레이어의 등번호를 초기화하는 메서드입니다.
+* 등번호는 플레이어의 개인 ID로 지정됩니다.
+
 ##
 ## Scores 클래스
 최소 지원 레벨: 7(2.1.0) | 권장 지원 레벨: 7(2.1.0)
