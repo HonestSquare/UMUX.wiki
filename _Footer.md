@@ -1,4 +1,4 @@
-Ctrl + F를 통해 개별 열람이 가능합니다.
+`Ctrl + F`를 통해 개별 열람이 가능합니다.
 ***
 [🧮UM storage](https://haxballusemapstorage.wixsite.com/haxball)
  | [☕UM cafe](https://cafe.naver.com/usemapmakerno1)
