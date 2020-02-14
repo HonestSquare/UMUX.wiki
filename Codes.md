@@ -38,7 +38,9 @@
 `ROOM.setTimeLimit(id : ScoresObject)`
 
 ## GameManger 클래스
-최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
 
 게임 속 이벤트 제어를 담당하는 클래스입니다.
 ### `gameStats : int`
@@ -46,7 +48,9 @@
 ### `error : bool`
 
 ### `ballPos : vector2`
-* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 6(2.0.1)
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   6(2.0.1)    |
 * 공의 좌표를 저장하는 변수입니다.
 
 ### `stateRecording : bool`
@@ -94,25 +98,39 @@
 
 ### `onRoomLink`
 `onRoomLink(address : string)`
-* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
 * 서버 가동 직후 링크가 생성될 시점에 호출되는 메서드입니다.
 
 ### `onKickRateLimitSet`
 `onKickRateLimitSet(min : int, rate : int, brust : int, player : PlayerObject)`
+
 ### `getBallPosX`
-* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 6(2.0.1)
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   6(2.0.1)    |
+
 ### `getBallPosY`
-* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 6(2.0.1)
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   6(2.0.1)    |
+
 ### `getBallPosition`
-* 최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 6(2.0.1)
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   6(2.0.1)    |
+
 ### `startRecording`
 
 ### `stopRecording`
 ##
 ## Administration 클래스
-최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
-
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
 방 운영과 직결되는 관리 클래스입니다.
+
 ### `kicked : bool`
 
 ### `dynamicAdmin : bool`
@@ -163,9 +181,10 @@
 * 권리자 로그인을 성공하면 처리하는 메서드입니다.
 
 ### `getAdminstats`
-- API 레벨 6(2.0.1) 이전: `getAdminstats(player : PlayerObject)`
-- API 레벨 7(2.1.0) 이후: `getAdminstats(player : int)`
-
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `getAdminstats(player : PlayerObject)` |
+|   7(2.1.0)~    | `getAdminstats(player : int)` |
 * 플레이어의 권한을 확인하는 메서드입니다.
 * `2`: 권한이 있으면 이 값을 반환합니다.
 * `1`: 보조 권한이 있으면 이 값을 반환합니다.
@@ -177,15 +196,17 @@
 * 채금자일 경우 채팅 금지 메시지를 출력합니다.
 
 ### `setAdmin`
-- API 레벨 6(2.0.1) 이전: `setAdmin(player : PlayerObject)`
-- API 레벨 7(2.1.0) 이후: `setAdmin(player : int)`
-
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `setAdmin(player : PlayerObject)` |
+|   7(2.1.0)~    | `setAdmin(player : int)` |
 * 플레이어의 권한을 설정하는 메서드입니다.
 
 ### `setSubAdmin`
-- API 레벨 6(2.0.1) 이전: `setSubAdmin(player : PlayerObject)`
-- API 레벨 7(2.1.0) 이후: `setSubAdmin(player : int)`
-
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `setSubAdmin(player : PlayerObject)` |
+|   7(2.1.0)~    | `setSubAdmin(player : int)` |
 * 플레이어의 보조 권한을 설정하는 메서드입니다.
 
 ### `setDynamicAdmin`
@@ -290,32 +311,34 @@
 * `password`의 값이 없으면 호출을 거부합니다.
 
 ### `deleteAdmin`
-- API 레벨 6(2.0.1) 이전: `deleteAdmin(player : PlayerObject)`
-- API 레벨 7(2.1.0) 이후: `deleteAdmin(player : int)`
-
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `deleteAdmin(player : PlayerObject)` |
+|   7(2.1.0)~    | `deleteAdmin(player : int)` |
 * 플레이어의 권한을 해제하는 메서드입니다.
 
 ### `deleteSubAdmin`
-- API 레벨 6(2.0.1) 이전: `deleteSubAdmin(player : PlayerObject)`
-- API 레벨 7(2.1.0) 이후: `deleteSubAdmin(player : int)`
-
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `deleteSubAdmin(player : PlayerObject)` |
+|   7(2.1.0)~    | `deleteSubAdmin(player : int)` |
 * 플레이어의 보조 권한을 해제하는 메서드입니다.
 
 ### `putPause`
 `putPause(player: PlayerObject)`
-
 * 게임을 일시적으로 중단하는 메서드입니다.
 
 ### `unPause`
 `unPause(player: PlayerObject)`
-
 * 게임을 재개하는 메서드입니다.
 
 ##
 ## Notice 클래스
-최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
-
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
 알림 및 메시지를 관리하는 클래스입니다.
+
 ### `devCheck`
 `devCheck(player : PlayerObject)`
 ### `info`
@@ -350,15 +373,18 @@
 * `color`가 조건문 외의 값을 가지면 "0xFFFFFF"로 반환합니다.
 
 ### `getStyle`
-- API 레벨 5(2.0.0) 이전: `getStyle(style : int)`
-- API 레벨 6(2.0.1) 이후: `getStyle(style : int | string)`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~5(2.0.0)    | `getStyle(style : int)` |
+|   6(2.0.1)~    | `getStyle(style : int | string)` |
 * 알림 메시지의 글꼴 형식을 지정합니다.
 * API 레벨 6(2.0.1) 이후에는 문자열을 `style`의 인자값으로 전달할 수 있습니다.
 
 ##
 ## ChatSystem 클래스
-최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
-
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
 채팅 시스템에 관련된 클래스입니다.
 
 ### `face : []string`
@@ -426,33 +452,33 @@
 
 ### `setAllChat`
 `setAllChat(player : PlayerObject, msg : string)`
-
 * 전체 채팅 명령어를 처리하는 메서드입니다.
 * 50자 내외 글자수 제한이 있습니다.
 
 ### `setWhisperChat`
 `setWhisperChat(player : PlayerObject, msg : string)`
-
 * 귓속말 채팅 명령어를 처리하는 메서드입니다.
 * 70자 내외 글자수 제한이 있습니다.
 
 ### `setTeamChat`
 `setTeamChat(player : PlayerObject, msg : string)`
-
 * 팀 채팅 명령어를 처리하는 메서드입니다.
 * 50자 내외 글자수 제한이 있습니다.
 
 ### `setChatMode`
-- API 레벨 6(2.0.1) 이전: `setTeamChat(player : PlayerObject, msg : string)`
-- API 레벨 7(2.1.0) 이후: `setTeamChat(player : int, msg : string)`
-
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `setTeamChat(player : PlayerObject, msg : string)` |
+|   7(2.1.0)~    | `setTeamChat(player : int, msg : string)` |
 * 채팅 모드를 설정하는 메서드입니다.
 
 ##
 ## Commands 클래스
-최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
-
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
 명령어 동작을 담당하는 클래스입니다.
+
 ### `recommendCom`
 `recommendCom(kind : string, commands : string)`
 
@@ -518,7 +544,9 @@
 
 ### `qScore`
 `qScore(player : PlayerObject)`
-* 최소 지원 레벨: 6(2.0.1) | 권장 지원 레벨: 7(2.1.0)
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   6(2.0.1)    |   7(2.1.0)    |
 * 점수 정보의 상세 도움말을 출력하는 메서드입니다.
 
 ### `infoRoom`
@@ -539,13 +567,17 @@
 
 ### `infoScore`
 `infoScore(player : PlayerObject, msg : string)`
-* 최소 지원 레벨: 7(2.1.0) | 권장 지원 레벨: 7(2.1.0)
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   7(2.1.0)    |   7(2.1.0)    |
 * 플레이어의 전적을 출력하는 메서드입니다.
 * `index`의 값이 조건 내에서 유효하면 해당 값에 맞는 개인 ID를 가진 플레이어의 정보가 출력됩니다.
 
 ### `infoRanking`
 `infoRanking(player : PlayerObject, msg : string)`
-* 최소 지원 레벨: 7(2.1.0) | 권장 지원 레벨: 7(2.1.0)
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   7(2.1.0)    |   7(2.1.0)    |
 * 플레이어의 랭킹 정보를 출력하는 메서드입니다.
 * `index`의 값이 조건 내에서 유효하면 해당 값에 맞는 개인 ID를 가진 플레이어의 정보가 출력됩니다.
 
@@ -590,18 +622,21 @@
 `setRecording(player : PlayerObject)`
 
 ### `loadMap`
-- API 레벨 6(2.0.1) 이전: `loadMap(player : PlayerObject, mapId : string)`
-- API 레벨 7(2.1.0) 이후: `loadMap(player : PlayerObject, msg : string)`
-
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `loadMap(player : PlayerObject, mapId : string)` |
+|   7(2.1.0)~    | `loadMap(player : PlayerObject, msg : string)` |
 * 내장 맵 로드 명령어를 처리하는 메서드입니다.
 * API 레벨 6(2.0.0) 이전에는 맵 ID를 1부터 12까지의 값만 인식됩니다.
 * API 레벨 7(2.0.1) 이후에는 맵 ID를 내장 맵의 개수에 따라 유동적으로 인식됩니다.
 
 ##
 ## Player 클래스
-최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
-
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
 게임 플레이어와 관련된 클래스입니다.
+
 ### `mark : []string`
 * 채팅 마크입니다.
 
@@ -650,8 +685,11 @@
 * `Privateid`의 값은 개인 ID입니다.
 
 ### `getPosX`
+
 ### `getPosY`
+
 ### `getPosition`
+
 ### `getAddress`
 `getAddress(searchId : int)`
 * 플레이어의 공용 주소를 구하는 메서드입니다.
@@ -716,15 +754,18 @@
 
 ##
 ## Scores 클래스
-최소 지원 레벨: 7(2.1.0) | 권장 지원 레벨: 7(2.1.0)
-
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   7(2.1.0)    |   7(2.1.0)    |
 랭킹 및 전적 시스템의 작동 기반 클래스입니다.
 
 ##
 ## TimeManager 클래스
-최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
-
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
 날짜 및 시간과 관련된 클래스입니다.
+
 ### `getDate`
 ### `updateTimsg`
 ### `showDate`
@@ -742,9 +783,11 @@
 ### `showNomarlTime`
 ##
 ## IoSystem 클래스
-최소 지원 레벨: 5(2.0.0) | 권장 지원 레벨: 7(2.1.0)
-
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
 내부 시스템 또는 서버 초기화를 담당하는 클래스입니다.
+
 ### `initialized`
 ### `VersionRoom`
 ### `VersionUMUX`
