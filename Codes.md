@@ -809,7 +809,6 @@
 |   5(2.0.0)    |   7(2.1.0)    |
 
 날짜 및 시간과 관련된 클래스입니다.
-
 ### `getDate`
 ### `updateTimsg`
 ### `showDate`
@@ -825,6 +824,8 @@
 ### `updateTime`
 ### `showTime`
 ### `showNomarlTime`
+* Windows 작업 표시줄 형식으로 시간을 출력하는 메서드입니다.
+
 ##
 ## IoSystem 클래스
 | 최소 지원 레벨 | 권장 지원 레벨 |
@@ -833,10 +834,20 @@
 
 내부 시스템 또는 서버 초기화를 담당하는 클래스입니다.
 
-### `initialized`
-### `VersionRoom`
-### `VersionUMUX`
-### `SecurityPatchLevel`
+### `initialized : bool`
+* 서버 초기화 여부를 저장하는 변수입니다.
+
+### `VersionRoom : version`
+* 서버 버전입니다.
+
+### `VersionUMUX : umux_level`
+* UMUX 기반 버전을 저장하는 변수입니다.
+* 절대 임의로 값을 수정하거나 변경해서는 안 됩니다.
+
+### `SecurityPatchLevel : secp_level`
+* UMUX 보안 패치 수준을 저장하는 변수입니다.
+* 절대 임의로 값을 수정하거나 변경해서는 안 됩니다.
+
 ### `log`
 `log(io : bool, msg : string)`
 * 콘솔창을 입출력하는 메서드입니다.
@@ -844,19 +855,34 @@
 * `io`의 값이`false`이면 방에서 콘솔창으로 출력합니다.
 
 ### `getInit`
+* 서버 초기화 여부를 확인하는 메서드입니다.
+
 ### `getVersionRoom`
 ### `getVersionUMUX`
 ### `getSecurityPatchLevel`
+
 ### `setInit`
+* 서버를 초기화하는 메서드입니다.
+* `initialized`의 값을 제어합니다.
 
 ### `setLine`
 `setLine(amount : string, line : int)`
+* 숫자의 자릿수를 교정하는 메서드입니다.
 
 ### `showInfo`
+* 서버 및 시스템 정보를 출력하는 메서드입니다.
+* 서버 버전이 포함됩니다.
+* UMUX 기반 버전이 포함됩니다.
+* UMUX 보안 패치 수준이 포함됩니다.
 
 ## 기타
 ### `var commands`
+* 명령어 대응을 담당하는 변수입니다.
+
 ### `const maps`
 `maps = []stadiumObject`
+* 시스템 내장 맵 데이터를 저장하는 변수입니다.
+
 ### `const mapsName`
 `mapsName = []string`
+* 시스템 내장 맵의 이름 데이터를 저장하는 변수입니다.
