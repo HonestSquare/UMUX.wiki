@@ -690,11 +690,26 @@
 * 플레이어의 공용 ID를 구하는 메서드입니다.
 * `Privateid`의 값은 개인 ID입니다.
 
+### `getPosition`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `getPosition(player : PlayerObject)` |
+|   7(2.1.0)~    | `getPosition(player : int)` |
+* 플레이어의 좌표를 구하는 메서드입니다.
+
 ### `getPosX`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `getPosX(player : PlayerObject)` |
+|   7(2.1.0)~    | `getPosX(player : int)` |
+* 플레이어의 X좌표를 구하는 메서드입니다.
 
 ### `getPosY`
-
-### `getPosition`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `getPosY(player : PlayerObject)` |
+|   7(2.1.0)~    | `getPosY(player : int)` |
+* 플레이어의 Y좌표를 구하는 메서드입니다.
 
 ### `getAddress`
 `getAddress(searchId : int)`
@@ -703,6 +718,29 @@
 ### `getNetwork`
 `getNetwork(searchId : int)`
 * 플레이어의 공용 네트워크를 구하는 메서드입니다.
+
+### `setPosition`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   7(2.1.0)    |   7(2.1.0)    |
+`setPosition(player : int, x : float, y : float)`
+* 플레이어의 좌표를 지정하는 메서드입니다.
+
+### `setX`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `setPosX(player : PlayerObject, msg : float)` |
+|   7(2.1.0)~    | `setPosX(player : int, x : float)` |
+* 플레이어의 X좌표를 지정하는 메서드입니다.
+* API 레벨 6(2.0.1) 이전에는 소수점 아래 5자리까지만 인식합니다.
+
+### `setY`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~6(2.0.1)    | `setPosY(player : PlayerObject, msg : float)` |
+|   7(2.1.0)~    | `setPosY(player : int, x : float)` |
+* 플레이어의 Y좌표를 지정하는 메서드입니다.
+* API 레벨 6(2.0.1) 이전에는 소수점 아래 5자리까지만 인식합니다.
 
 ### `setAvatar`
 `setAvatar(player : PlayerObject, msg : string)`
@@ -718,8 +756,6 @@
 `setTeam(id : int, team : int)`
 * 플레이어의 팀을 지정하는 메서드입니다.
 
-### `setX`
-### `setY`
 ### `setAddress`
 `setAddress(player : int, address : int)`
 * 플레이어의 공용 주소를 지정하는 메서드입니다.
