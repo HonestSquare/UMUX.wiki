@@ -879,13 +879,11 @@
 * 절대 임의로 값을 수정하거나 변경해서는 안 됩니다.
 
 ## 기타
-### `var commands`
+### `var commands : []commandsObject`
 * 명령어 대응을 담당하는 변수입니다.
 
-### `const maps`
-`maps = []stadiumObject`
+### `const maps : []stadiumObject`
 * 시스템 내장 맵 데이터를 저장하는 변수입니다.
 
-### `const mapsName`
-`mapsName = []string`
+### `const mapsName : []string`
 * 시스템 내장 맵의 이름 데이터를 저장하는 변수입니다.
