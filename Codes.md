@@ -379,7 +379,7 @@
 |    API 레벨    |     형식       |
 | -------------- | ------------- |
 |   ~5(2.0.0)    | `getStyle(style : int)` |
-|   6(2.0.1)~    | `getStyle(style : int | string)` |
+|   6(2.0.1)~    | `getStyle(style : int or string)` |
 * 알림 메시지의 글꼴 형식을 지정합니다.
 * API 레벨 6(2.0.1) 이후에는 문자열을 `style`의 인자값으로 전달할 수 있습니다.
 
