@@ -720,10 +720,10 @@
 * 플레이어의 공용 네트워크를 구하는 메서드입니다.
 
 ### `setPosition`
+`setPosition(player : int, x : float, y : float)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   7(2.1.0)    |   7(2.1.0)    |
-`setPosition(player : int, x : float, y : float)`
 * 플레이어의 좌표를 지정하는 메서드입니다.
 
 ### `setX`
