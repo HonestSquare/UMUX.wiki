@@ -1,25 +1,6 @@
 # UMUX 코드 해설
 * 본 문서는 API 레벨 5(2.0.0 Busan)를 기반으로 작성하였습니다.
 * `Ctrl + F`를 통해 개별 열람이 가능합니다.
-<details>
-    <summary>문서 목차</summary>
-
-| 목록 |
-|-----|
-| [콘솔창 입출력](https://github.com/HonestSquare/UMUX/wiki/Codes#%EC%BD%98%EC%86%94%EC%B0%BD-%EC%9E%85%EC%B6%9C%EB%A0%A5) |
-| [초기화](https://github.com/HonestSquare/UMUX/wiki/Codes#%EC%B4%88%EA%B8%B0%ED%99%94) |
-| [GameManger 클래스](https://github.com/HonestSquare/UMUX/wiki/Codes#gamemanger-%ED%81%B4%EB%9E%98%EC%8A%A4) |
-| [Administration 클래스](https://github.com/HonestSquare/UMUX/wiki/Codes#administration-%ED%81%B4%EB%9E%98%EC%8A%A4) |
-| [Notice 클래스](https://github.com/HonestSquare/UMUX/wiki/Codes#notice-%ED%81%B4%EB%9E%98%EC%8A%A4) |
-| [ChatSystem 클래스](https://github.com/HonestSquare/UMUX/wiki/Codes#chatsystem-%ED%81%B4%EB%9E%98%EC%8A%A4) |
-| [Commands 클래스](https://github.com/HonestSquare/UMUX/wiki/Codes#commands-%ED%81%B4%EB%9E%98%EC%8A%A4) |
-| [Player 클래스](https://github.com/HonestSquare/UMUX/wiki/Codes#player-%ED%81%B4%EB%9E%98%EC%8A%A4) |
-| [Scores 클래스](https://github.com/HonestSquare/UMUX/wiki/Codes#scores-%ED%81%B4%EB%9E%98%EC%8A%A4) |
-| [TimeManager 클래스](https://github.com/HonestSquare/UMUX/wiki/Codes#timemanager-%ED%81%B4%EB%9E%98%EC%8A%A4) |
-| [IoSystem 클래스](https://github.com/HonestSquare/UMUX/wiki/Codes#iosystem-%ED%81%B4%EB%9E%98%EC%8A%A4) |
-| [기타](https://github.com/HonestSquare/UMUX/wiki/Codes#%EA%B8%B0%ED%83%80) |
-
-</details>
 
 ##
 <details>
