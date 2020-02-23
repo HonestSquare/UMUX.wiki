@@ -4,4 +4,4 @@
 #### [🗝User Guidelines](https://github.com/HonestSquare/UMUX/wiki/UMUX-User-Guidelines)
 #### [🛠Beta Program](https://github.com/HonestSquare/UMUX/wiki/UMUX-Beta-Program)
 #### [📝Licence](https://github.com/HonestSquare/UMUX/blob/master/LICENCE)
-#### [💻Hosting a Server](https://github.com/HonestSquare/UMUX/wiki/HOW-TO-HOST-A-SEVER)
+#### [💻Hosting a Server](https://github.com/HonestSquare/UMUX/wiki/HOW-TO-HOST-A-SERVER)
