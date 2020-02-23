@@ -21,14 +21,19 @@
 
 </details>
 
-## 콘솔창 입출력
+##
+<details>
+    <summary>콘솔창 입출력</summary>
+
 ### 콘솔창 입출력
 #### `c`
 `c(msg: string)`
 * 콘솔창에서 방으로 메시지를 입력하는 메서드입니다.
+</details>
 
-##
-## 초기화
+<details>
+    <summary>초기화</summary>
+
 #### `ROOMNAME : string`
 #### `MAXPLAYERS : int `
 #### `PLAYERNAME : string`
@@ -56,8 +61,11 @@
 
 #### `ROOM.setTimeLimit`
 `ROOM.setTimeLimit(id : ScoresObject)`
+</details>
 
-## GameManger 클래스
+<details>
+    <summary>GameManger 클래스</summary>
+
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   5(2.0.0)    |   7(2.1.0)    |
@@ -145,8 +153,11 @@
 ### `startRecording`
 
 ### `stopRecording`
-##
-## Administration 클래스
+</details>
+
+<details>
+    <summary>Administration 클래스</summary>
+
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   5(2.0.0)    |   7(2.1.0)    |
@@ -354,8 +365,11 @@
 `unPause(player: PlayerObject)`
 * 게임을 재개하는 메서드입니다.
 
-##
-## Notice 클래스
+</details>
+
+<details>
+    <summary>Notice 클래스</summary>
+
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   5(2.0.0)    |   7(2.1.0)    |
@@ -403,8 +417,11 @@
 * 알림 메시지의 글꼴 형식을 지정합니다.
 * API 레벨 6(2.0.1) 이후에는 문자열을 `style`의 인자값으로 전달할 수 있습니다.
 
-##
-## ChatSystem 클래스
+</details>
+
+<details>
+    <summary>ChatSystem 클래스</summary>
+
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   5(2.0.0)    |   7(2.1.0)    |
@@ -496,8 +513,11 @@
 |   7(2.1.0)~    | `setTeamChat(player : int, msg : string)` |
 * 채팅 모드를 설정하는 메서드입니다.
 
-##
-## Commands 클래스
+</details>
+
+<details>
+    <summary>Commands 클래스</summary>
+
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   5(2.0.0)    |   7(2.1.0)    |
@@ -655,8 +675,11 @@
 * API 레벨 6(2.0.0) 이전에는 맵 ID를 1부터 12까지의 값만 인식됩니다.
 * API 레벨 7(2.0.1) 이후에는 맵 ID를 내장 맵의 개수에 따라 유동적으로 인식됩니다.
 
-##
-## Player 클래스
+</details>
+
+<details>
+    <summary>Player 클래스</summary>
+
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   5(2.0.0)    |   7(2.1.0)    |
@@ -814,16 +837,22 @@
 * 플레이어의 등번호를 초기화하는 메서드입니다.
 * 등번호는 플레이어의 개인 ID로 지정됩니다.
 
-##
-## Scores 클래스
+</details>
+
+<details>
+    <summary>Scores 클래스</summary>
+
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   7(2.1.0)    |   7(2.1.0)    |
 
 랭킹 및 전적 시스템의 작동 기반 클래스입니다.
 
-##
-## TimeManager 클래스
+</details>
+
+<details>
+    <summary>TimeManager 클래스</summary>
+
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   5(2.0.0)    |   7(2.1.0)    |
@@ -846,8 +875,11 @@
 ### `showNomarlTime`
 * Windows 작업 표시줄 형식으로 시간을 출력하는 메서드입니다.
 
-##
-## IoSystem 클래스
+</details>
+
+<details>
+    <summary>IoSystem 클래스</summary>
+
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
 |   5(2.0.0)    |   7(2.1.0)    |
@@ -898,7 +930,11 @@
 * UMUX 보안 패치 수준이 포함됩니다.
 * 절대 임의로 값을 수정하거나 변경해서는 안 됩니다.
 
-## 기타
+</details>
+
+<details>
+    <summary>기타</summary>
+
 ### `var commands : []commandsObject`
 * 명령어 대응을 담당하는 변수입니다.
 
@@ -907,3 +943,5 @@
 
 ### `const mapsName : []string`
 * 시스템 내장 맵의 이름 데이터를 저장하는 변수입니다.
+
+</details>
