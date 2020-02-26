@@ -44,6 +44,7 @@
 `ROOM.setTimeLimit(id : ScoresObject)`
 </details>
 
+##
 <details>
     <summary>GameManger 클래스</summary>
 
@@ -136,6 +137,7 @@
 ### `stopRecording`
 </details>
 
+##
 <details>
     <summary>Administration 클래스</summary>
 
@@ -348,6 +350,7 @@
 
 </details>
 
+##
 <details>
     <summary>Notice 클래스</summary>
 
@@ -400,6 +403,7 @@
 
 </details>
 
+##
 <details>
     <summary>ChatSystem 클래스</summary>
 
@@ -496,6 +500,7 @@
 
 </details>
 
+##
 <details>
     <summary>Commands 클래스</summary>
 
@@ -658,6 +663,7 @@
 
 </details>
 
+##
 <details>
     <summary>Player 클래스</summary>
 
@@ -926,6 +932,7 @@
 
 </details>
 
+##
 <details>
     <summary>Scores 클래스</summary>
 
@@ -1128,6 +1135,7 @@
 
 </details>
 
+##
 <details>
     <summary>TimeManager 클래스</summary>
 
@@ -1155,6 +1163,7 @@
 
 </details>
 
+##
 <details>
     <summary>IoSystem 클래스</summary>
 
@@ -1210,6 +1219,7 @@
 
 </details>
 
+##
 <details>
     <summary>기타</summary>
 
