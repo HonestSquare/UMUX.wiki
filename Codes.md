@@ -935,6 +935,197 @@
 
 랭킹 및 전적 시스템의 작동 기반 클래스입니다.
 
+### `totalRedGoals : int`
+* 레드팀의 골 누적 개수를 저장하는 변수입니다.
+
+### `totalBlueGoals : int`
+* 블루팀의 골 누적 개수를 저장하는 변수입니다.
+
+### `holder : int`
+* 공을 잡은 선두 플레이어의 ID를 저장하는 변수입니다.
+
+### `rankList : []scoreObject`
+* 개별 플레이어의 전적 정보를 저장하는 객체의 구조체입니다.
+
+### `scoreList : []scoreObject`
+* 점수 증차감량에 관한 객체의 배열입니다.
+
+### `initStatus`
+`initStatus(player : int)`
+* 플레이어의 전적 정보를 초기화하는 메서드입니다.
+* 점수가 아닌 횟수를 데이터로 저장합니다.
+
+### `initRanking`
+`initRanking(player : int)`
+* 플레이어의 랭킹 순위를 초기화하는 메서드입니다.
+
+### `initHolder`
+* 선두 플레이어를 초기화하는 메서드입니다
+
+### `getRedGoals`
+* 레드팀의 골 개수를 구하는 메서드입니다.
+
+### `getBlueGoals`
+* 블루팀의 골 개수를 구하는 메서드입니다.
+
+### `getTotalRedGoals`
+* 레드팀의 누적 골 개수를 구하는 메서드입니다.
+
+### `getTotalBlueGoals`
+* 블루팀의 누적 골 개수를 구하는 메서드입니다.
+
+### `getWinner`
+* 승리 팀을 판정하는 메서드입니다.
+* `1`: 레드팀이 승리하면 이 값을 반환합니다.
+* `2`: 블루팀이 승리하면 이 값을 반환합니다.
+* `3`: 무승부이면 이 값을 반환합니다.
+
+### `getGameTime`
+* 게임 시간을 구하는 메서드입니다.
+
+### `getStatsWin`
+`getStatsWin(index : int)`
+* 플레이어의 우승 전적을 구하는 메서드입니다.
+
+### `getStatsWin`
+`getStatsWin(index : int)`
+* 플레이어의 우승 전적을 구하는 메서드입니다.
+
+### `getStatsLost`
+`getStatsLost(index : int)`
+* 플레이어의 패배 전적을 구하는 메서드입니다.
+
+### `getStatsGoal`
+`getStatsGoal(index : int)`
+* 플레이어의 골 전적을 구하는 메서드입니다.
+
+### `getStatsOG`
+`getStatsOG(index : int)`
+* 플레이어의 자책골 전적을 구하는 메서드입니다.
+
+### `getPlayerStats`
+`getPlayerStats(player : int)`
+* 플레이어의 전적 정보를 구하는 메서드입니다.
+
+### `getRanking`
+`getRanking(player : int)`
+* 플레이어의 랭킹 순위를 구하는 메서드입니다.
+
+### `getDisc`
+`getDisc(index : int)`
+* 디스크 객체를 구하는 메서드입니다.
+
+### `getDiscPosition`
+`getDiscPosition(index : int)`
+* 디스크의 좌표를 구하는 메서드입니다.
+
+### `getDiscPosX`
+`getDiscPosX(index : int)`
+* 디스크의 X좌표를 구하는 메서드입니다.
+
+### `getDiscPosY`
+`getDiscPosY(index : int)`
+* 디스크의 Y좌표를 구하는 메서드입니다.
+
+### `getDiscSpeedX`
+`getDiscSpeedX(index : int)`
+* 디스크의 X 속도를 구하는 메서드입니다.
+
+### `getDiscSpeedY`
+`getDiscSpeedY(index : int)`
+* 디스크의 Y 속도를 구하는 메서드입니다.
+
+### `getDiscGravityX`
+`getDiscGravityX(index : int)`
+* 디스크의 X 중력을 구하는 메서드입니다.
+
+### `getDiscGravityY`
+`getDiscGravityY(index : int)`
+* 디스크의 Y 중력을 구하는 메서드입니다.
+
+### `getDiscRadius`
+`getDiscRadius(index : int)`
+* 디스크의 반지름을 구하는 메서드입니다.
+
+### `getDiscBcoeff`
+`getDiscBcoeff(index : int)`
+* 디스크의 바운스를 구하는 메서드입니다.
+
+### `getDiscInvMass`
+`getDiscInvMass(index : int)`
+* 디스크의 역질량을 구하는 메서드입니다.
+
+### `getDiscDamping`
+`getDiscDamping(index : int)`
+* 디스크의 제동을 구하는 메서드입니다.
+
+### `getDiscColor`
+`getDiscColor(index : int)`
+* 디스크의 색상을 구하는 메서드입니다.
+
+### `getDiscColMask`
+`getDiscColMask(index : int)`
+* 디스크의 충돌 마스크를 구하는 메서드입니다.
+
+### `getDiscColGroup`
+`getDiscColGroup(index : int)`
+* 디스크의 충돌 그룹을 구하는 메서드입니다.
+
+### `getDistance`
+`getDistance(index : int)`
+* 두 객체 간의 거리를 구하는 메서드입니다.
+
+### `getHolder`
+* 선두 플레어어의 ID를 구하는 메서드입니다.
+
+### `sendRanking`
+`sendRanking(index : int, player : int)`
+* 랭킹 메시지를 보내는 메서드입니다.
+* `index`의 랭킹 정보를 보냅니다.
+* `player`를 대상으로 출력합니다.
+
+### `setHolder`
+`setHolder(player : int)`
+* 선두 플레이어를 지정하는 메서드입니다.
+
+### `setStatsWin`
+`setStatsWin(index : int, value : int)`
+* 플레이어의 승리 전적을 지정하는 메서드입니다.
+
+### `setStatsLost`
+`setStatsLost(index : int, value : int)`
+* 플레이어의 패배 전적을 지정하는 메서드입니다.
+
+### `setStatsGoal`
+`setStatsGoal(index : int, value : int)`
+* 플레이어의 골 전적을 지정하는 메서드입니다.
+
+### `setStatsOG`
+`setStatsOG(index : int, value : int)`
+* 플레이어의 자책골 전적을 지정하는 메서드입니다.
+
+### `setRanking`
+`setRanking(newIndex, oldIndex)`
+* 랭킹을 지정하는 메서드입니다.
+
+### `updateHolder`
+`updateHolder(id : int)`
+* 선두 플레이어를 갱신하는 메서드입니다.
+
+### `updateTotalGoals`
+* 누적 골 개수를 갱신하는 메서드입니다.
+
+### `updateRanking`
+* 전적을 갱신하는 메서드입니다.
+
+### `showPlayerStats`
+`showPlayerStats(player : int)`
+* 플레이어의 점수 정보를 출력하는 메서드입니다.
+
+### `showRankingStats`
+`showRankingStats(player : int)`
+* 전적 상세 정보를 출력하는 메서드입니다.
+
 </details>
 
 <details>
