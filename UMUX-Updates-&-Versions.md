@@ -170,4 +170,15 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 
 </details>
 
+<details>
+    <summary>API 레벨 8</summary>
+
+# API 8
+다음과 같은 업데이트 내역이 있습니다.
+- 곧 공개됩니다.
+
+보안 패치 수준: -
+
+</details>
+
 ##
