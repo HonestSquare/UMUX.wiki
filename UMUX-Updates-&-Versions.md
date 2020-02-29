@@ -182,7 +182,9 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - 서버 중단 (외부)명령어 추가
 - 내장 맵 정보 갱신 시스템 추가
 - 서버 작동 직후, 로그에 간략 정보 출력 메시지 추가
+- ![](https://cafeptthumb-phinf.pstatic.net/MjAyMDAyMjlfMjgz/MDAxNTgyOTQ1NDU3OTkw.equb9sSBkE6IIrRuVJLFvXLfUf00qvtmLB8EHqnPP2og.1qRnfXPdIerAIcxWI-tOLZ6iv8stLFrTcOjB63Ey3JUg.PNG/2.png?type=w740)
 - 로그 내 서버 복구 메시지 추가
+- ![](https://cafeptthumb-phinf.pstatic.net/MjAyMDAyMjlfMTA3/MDAxNTgyOTQ1NDU3NzM5.Ft4aZ4E7-Qks7S_KcyHamORXCkwnzUiwgRq2xnC3QjAg.dy04opxWJhTHzsYVcav6-AWJnEAW3vqyztdEPExkk9Yg.PNG/12312312313123213.png?type=w740)
 - 일부 도움말 추가 및 개선
 - 슈퍼 블랙리스트/블랙리스트 데이터 통합
 - 일부 플레이어 닉네임의 특정 문자를 잘못 인식하여 블랙리스트로 표시되거나 게임이 멈추던 문제 해결
