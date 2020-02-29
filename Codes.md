@@ -7,16 +7,32 @@
     <summary>콘솔창 입출력</summary>
 
 ### 콘솔창 입출력
+오직 서버 콘솔창에서만 사용 가능한 메서드가 모여있는 항목입니다.
+
 #### `c`
-`c(msg: string)`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `function c(msg : string)` |
+|   8(2.2.0)~    | `const c(msg : string)` |
 * 콘솔창에서 방으로 메시지를 입력하는 메서드입니다.
+
+#### `stopbot`
+`const stopbot()`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 서버 가동을 중단하는 메서드입니다.
+* 이 메서드를 사용하는 동안 게임에서 접속이 불가능합니다.
+
 </details>
 
 <details>
     <summary>초기화</summary>
 
 #### `ROOMNAME : string`
+
 #### `MAXPLAYERS : int `
+
 #### `PLAYERNAME : string`
 * 방장 이름입니다. 그대로 두는 것을 권장합니다.
 * 기본값은 `' '`입니다.
@@ -31,6 +47,31 @@
 * `true`는 공개, `false`는 비공개로 열립니다.
 * `false`일 경우 `ChatSystem` 클래스의 일부 메서드 사용에 제약을 받게 됩니다.
 * 기본값은 `true`입니다.
+
+#### `CODE : code`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 지역 코드입니다.
+
+#### `LAT : float`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 서버가 위치할 위도입니다.
+
+#### `LON : float`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 서버가 위치할 경도입니다.
+
+#### `INITROOM`
+`const INITROOM(str : PASSWORD)`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 서버를 초기화하는 메서드입니다.
 
 #### `ROOM.setCustomStadium`
 `ROOM.setCustomStadium(id : maps)`
@@ -50,7 +91,7 @@
 
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   5(2.0.0)    |   7(2.1.0)    |
+|   5(2.0.0)    |   8(2.2.0)    |
 
 게임 속 이벤트 제어를 담당하는 클래스입니다.
 
@@ -65,6 +106,12 @@
 * 공의 좌표를 저장하는 변수입니다.
 
 ### `stateRecording : bool`
+
+### `link : address`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 서버의 링크를 저장하는 변수입니다.
 
 ### `onGameStart`
 * 게임이 시작될 때 실행하는 메서드입니다
@@ -98,6 +145,7 @@
 ### `onPositionReset`
 
 ### `onPlayerBallKick`
+`onPlayerBallKick(player : PlayerObject)`
 
 ### `onTeamGoal`
 `onTeamGoal(team : TeamID)`
@@ -111,11 +159,31 @@
 `onRoomLink(address : string)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   5(2.0.0)    |   7(2.1.0)    |
+|   5(2.0.0)    |   8(2.2.0)    |
 * 서버 가동 직후 링크가 생성될 시점에 호출되는 메서드입니다.
 
 ### `onKickRateLimitSet`
 `onKickRateLimitSet(min : int, rate : int, brust : int, player : PlayerObject)`
+
+### `initMapsInfo`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 맵 정보를 초기화하는 메서드입니다.
+* `mapsName`의 값을 제어합니다.
+
+### `getTeamMark`
+`getTeamMark(num : int)`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   7(2.1.0)    |   8(2.2.0)    |
+* 팀 ID를 문자열로 치환하여 반한하는 메서드입니다.
+
+### `getLink`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* `link`의 값을 구하는 메서드입니다.
 
 ### `getBallPosX`
 | 최소 지원 레벨 | 권장 지원 레벨 |
@@ -143,7 +211,7 @@
 
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   5(2.0.0)    |   7(2.1.0)    |
+|   5(2.0.0)    |   8(2.2.0)    |
 
 방 운영과 직결되는 관리 클래스입니다.
 
@@ -180,21 +248,28 @@
 
 ### `adminHelp`
 `adminhelp(player: PlayerObeject)`
+* 관리 명령어 목록을 출력합니다.
+
+### `adminComHelp`
+`adminComhelp(player: PlayerObeject)`
 * 관리 명령어 도움말을 출력합니다.
 
 ### `addBlacklist`
-`addBlacklist(name : string)`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `addBlacklist(name : string)` |
+|   8(2.2.0)~    | `addBlacklist(index : int)` |
 * 블랙리스트를 등록하는 메서드입니다.
 * `name`의 인자값은 플레이어의 닉네임입니다.
+* `index`의 인자값은 플레이어의 ID입니다.
 
 ### `addSuperBlacklist`
-`addSuperBlacklist(PublicId : int)`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `addSuperBlacklist(PublicId : int)` |
+|   8(2.2.0)~    | `addSuperBlacklist(index : int)` |
 * 슈퍼 블랙리스트를 등록하는 메서드입니다.
-* `PublicId`의 인자값은 플레이어의 공용 ID입니다.
-
-### `getAdmin`
-`getAdmin(player: PlayerObject)`
-* 권리자 로그인을 성공하면 처리하는 메서드입니다.
+* `PublicId`/`index`의 인자값은 플레이어의 공용 ID입니다.
 
 ### `getAdminstats`
 |    API 레벨    |     형식       |
@@ -205,6 +280,10 @@
 * `2`: 권한이 있으면 이 값을 반환합니다.
 * `1`: 보조 권한이 있으면 이 값을 반환합니다.
 * `false`: 아무 권한도 없으면 이 값을 반환합니다.
+
+### `getAdmin`
+`getAdmin(player: PlayerObject)`
+* 권리자 로그인을 성공하면 처리하는 메서드입니다.
 
 ### `getMute`
 `getMute(player: int)`
@@ -275,8 +354,11 @@
 * `ban`이 `true`이면 영구 퇴장으로 처리합니다.
 * `kicked`의 값을 제어합니다.
 
-### `setClearBans`
-`setClearBans(player: PlayerObject)`
+### `clearBans`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `setClearBans(player: PlayerObject)` |
+|   8(2.2.0)~    | `clearBans(player: int)` |
 * 영구 퇴장 명단을 초기화하는 메서드입니다.
 
 ### `showPassword`
@@ -294,14 +376,20 @@
 * 동일한 닉네임을 가진 다중의 플레이어가 있으면 ID의 번호가 더 높은 플레이어가 퇴장됩니다.
 
 ### `checkBlacklists`
-`checkBlacklists(name: string)`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `checkBlacklists(name: string)` |
+|   8(2.2.0)~    | `checkBlacklists(index: int)` |
 * 블랙리스트를 감지하는 메서드입니다.
-* API 레벨 7(2.1.0) 이후에는 `name`에 특수문자가 있으면 해당 영역을 임의의 값으로 치환됩니다.
+* API 레벨 7(2.1.0) 이후에는 닉네임에 특수문자가 있으면 해당 부분이 임의의 값으로 치환됩니다.
 * `true`: 블랙리스트가 감지되면 반환되는 값입니다.
 * `false`: 블랙리스트가 아닐 경우 반환되는 값입니다.
 
 ### `checkSuperBlacklists`
-`checkSuperBlacklists(name: string, id: int)`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `checkSuperBlacklists(name: string, id: int)` |
+|   8(2.2.0)~    | `checkSuperBlacklists(id: int)` |
 * 슈퍼 블랙리스트를 감지하는 메서드입니다.
 * 슈퍼 블랙리스트가 감지되면 해당 플레이어를 강제 퇴장합니다.
 
@@ -356,19 +444,27 @@
 
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   5(2.0.0)    |   7(2.1.0)    |
+|   5(2.0.0)    |   8(2.2.0)    |
 
 알림 및 메시지를 관리하는 클래스입니다.
 
 ### `devCheck`
 `devCheck(player : PlayerObject)`
+
 ### `info`
+
 ### `help`
+
 ### `infoPlayer`
+
 ### `notice`
+
 ### `cnot`
+
 ### `locked`
+
 ### `unlocked`
+
 ### `acess`
 `acess(player : PlayerObject)`
 
@@ -385,19 +481,19 @@
 ### `anounce`
 `anounce(msg : string, target : playerid, color : color, style : int, sound : int)`
 * 알림 메시지 함수입니다.
-* `getColor()`를 호출합니다.
-* `getStyle()`을 호출합니다.
+* `setColor()`를 호출합니다.
+* `setStyle()`을 호출합니다.
 
-### `getColor`
-`getColor(color : color)`
+### `setColor`
+`setColor(color : color)`
 * 알림 메시지의 글꼴 색상을 지정합니다.
 * `color`가 조건문 외의 값을 가지면 "0xFFFFFF"로 반환합니다.
 
-### `getStyle`
+### `setStyle`
 |    API 레벨    |     형식       |
 | -------------- | ------------- |
-|   ~5(2.0.0)    | `getStyle(style : int)` |
-|   6(2.0.1)~    | `getStyle(style : int or string)` |
+|   ~5(2.0.0)    | `setStyle(style : int)` |
+|   6(2.0.1)~    | `setStyle(style : int or string)` |
 * 알림 메시지의 글꼴 형식을 지정합니다.
 * API 레벨 6(2.0.1) 이후에는 문자열을 `style`의 인자값으로 전달할 수 있습니다.
 
@@ -409,9 +505,21 @@
 
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   5(2.0.0)    |   7(2.1.0)    |
+|   5(2.0.0)    |   8(2.2.0)    |
 
 채팅 시스템에 관련된 클래스입니다.
+
+### `MAXCHATMODE : int`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   7(2.1.0)    |   8(2.2.0)    |
+* 채팅 모드의 수를 저장하는 변수입니다.
+
+### `freezeChat : bool`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   7(2.1.0)    |   8(2.2.0)    |
+* 채팅의 얼림/녹임 여부를 저장하는 변수입니다.
 
 ### `face : []string`
 
@@ -454,7 +562,10 @@
 * 플레이어의 채팅 모드에 따라 채팅 메시지에서 도움말을 추가합니다.
 
 ### `sendHideChat`
-`sendHideChat(player : PlayerObject, msg : string, type : bool)`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `sendHideChat(player : PlayerObject, msg : string, type : bool)` |
+|   8(2.2.0)~    | `sendHideChat(player : int, msg : string, type : bool)` |
 
 ### `sendWhisperChat`
 `sendWhisperChat(toPlayer : int, fromPlayer : int, msg : string)`
@@ -506,7 +617,7 @@
 
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   5(2.0.0)    |   7(2.1.0)    |
+|   5(2.0.0)    |   8(2.2.0)    |
 
 명령어 동작을 담당하는 클래스입니다.
 
@@ -538,17 +649,26 @@
 * 봇방 도움말을 출력하는 메서드입니다.
 * 권한 여부에 따라 출력 내용의 차이가 있습니다.
 
-### `helpJoinP`
-`helpJoinP(player : PlayerObject)`
+### `joinHelpPers`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `helpJoinP(player : PlayerObject)` |
+|   8(2.2.0)~    | `joinHelpPers(player : PlayerObject)` |
 * 참가 도움말을 출력하는 메서드입니다.
 
-### `helpJoinA`
-`helpJoinA(player : PlayerObject)`
+### `joinHelpPub`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `helpJoinA(player : PlayerObject)` |
+|   8(2.2.0)~    | `joinHelpPub(player : PlayerObject)` |
 * 참가 도움말을 출력하는 메서드입니다.
 * 공용으로 출력됩니다.
 
-### `scoreHelp`
-`scoreHelp(player : PlayerObject)`
+### `rankHelp`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `scoreHelp(player : PlayerObject)` |
+|   8(2.2.0)~    | `rankHelp(player : PlayerObject)` |
 * 랭크 도움말을 출력하는 메서드입니다.
 * 권한 여부에 따라 출력 내용의 차이가 있습니다.
 
@@ -572,18 +692,25 @@
 ### `qChatmode`
 `qChatmode(player : PlayerObject)`
 * 채팅 모드의 상세 도움말을 출력하는 메서드입니다.
-
 ### `qScore`
 `qScore(player : PlayerObject)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   6(2.0.1)    |   7(2.1.0)    |
+|   6(2.0.1)    |   8(2.2.0)    |
 * 점수 정보의 상세 도움말을 출력하는 메서드입니다.
+
+### `qDisruptMode`
+`qDisruptMode(player : PlayerObject)`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 수신 모드의 상세 도움말을 출력하는 메서드입니다.
 
 ### `infoRoom`
 `infoRoom(player : PlayerObject, msg : string)`
 * 방 상세 정보를 출력하는 메서드입니다.
-* UMUX 기반임을 표시해야 합니다.
+* **UMUX 기반임을 표기해야 합니다.**
+* **보안 패치 수준을 표기해야 합니다.**
 * 릴리스 날짜는 최신 업데이트 날짜와 동일합니다.
 
 ### `infoPlayers`
@@ -600,7 +727,7 @@
 `infoScore(player : PlayerObject, msg : string)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 전적을 출력하는 메서드입니다.
 * `index`의 값이 조건 내에서 유효하면 해당 값에 맞는 개인 ID를 가진 플레이어의 정보가 출력됩니다.
 
@@ -608,7 +735,7 @@
 `infoRanking(player : PlayerObject, msg : string)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 랭킹 정보를 출력하는 메서드입니다.
 * `index`의 값이 조건 내에서 유효하면 해당 값에 맞는 개인 ID를 가진 플레이어의 정보가 출력됩니다.
 
@@ -616,9 +743,33 @@
 `setChatMode(player : PlayerObject, msg : string)`
 * 채팅 모드 설정 명령어를 처리하는 메서드입니다.
 
-### `setClearBans`
-`setClearBans(player : PlayerObject)`
-* 영구 퇴장 명단 초기화 명령어를 처리하는 메서드입니다.
+### `setDisruptMode`
+`setDisruptMode(player : PlayerObject)`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 수신 모드를 변경하는 메서드입니다.
+
+### `setFreezeChat`
+`setFreezeChat(player : PlayerObject)`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   7(2.1.0)    |   8(2.2.0)    |
+* 채팅창 얼리기 명령어를 처리하는 메서드입니다. 
+
+### `setUnFreezeChat`
+`setUnFreezeChat(player : PlayerObject)`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   7(2.1.0)    |   8(2.2.0)    |
+* 채팅창 녹이기 명령어를 처리하는 메서드입니다.
+
+### `setTeamColors`
+`setTeamColors(player : PlayerObject, msg : string)`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+* 유니폼 변경 명령어를 처리하는 메서드입니다.
 
 ### `setJoinPlayer`
 `setJoinPlayer(includedTeam : TeamID, toTeam : TeamID, name : string, id : int)`
@@ -669,18 +820,9 @@
 
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   5(2.0.0)    |   7(2.1.0)    |
+|   5(2.0.0)    |   8(2.2.0)    |
 
 게임 플레이어와 관련된 클래스입니다.
-
-### `mark : []string`
-* 채팅 마크입니다.
-
-### `superBlacklist : []int`
-* 슈퍼 블랙리스트 명단입니다.
-
-### `blacklist : []int`
-* 블랙리스트 명단입니다.
 
 ### `cntPlayers : int`
 * 접속 중인 플레이어의 인원입니다.
@@ -696,6 +838,18 @@
 
 ### `afkList : []int`
 * 장기 대기 플레이어 명단(자동)입니다.
+
+### `mark : []string`
+* 채팅 마크입니다.
+
+### `superBlacklist : []int`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   5(2.0.0)    |   7(2.1.0)    |
+* 슈퍼 블랙리스트 명단입니다.
+
+### `blacklist : []int`
+* 블랙리스트 명단입니다.
 
 ### `onPlayerTeamChange`
 `onPlayerTeamChange(player: PlayerObject, byPlayer: PlayerObject)`
@@ -724,49 +878,49 @@
 `getPlayer(index : int)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어 객체를 구하는 메서드입니다.
 
 ### `getGravityX`
 `getGravityX(index : int)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 X 중력을 구하는 메서드입니다.
 
 ### `getGravityY`
 `getGravityY(index : int)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 Y 중력을 구하는 메서드입니다.
 
 ### `getRadius`
 `getRadius(index : int)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 반지름을 구하는 메서드입니다.
 
 ### `getBcoeff`
 `getBcoeff(index : int)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 바운스를 구하는 메서드입니다.
 
 ### `getInvMass`
 `getInvMass(index : int)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 역질량을 구하는 메서드입니다.
 
 ### `getDamping`
 `getDamping(index : int)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 제동을 구하는 메서드입니다.
 
 ### `getPosX`
@@ -787,14 +941,14 @@
 `getSpeedX(index : int)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 X 속도를 구하는 메서드입니다.
 
 ### `getSpeedY`
 `getSpeedY(index : int)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 Y 속도를 구하는 메서드입니다.
 
 ### `getPosition`
@@ -817,7 +971,7 @@
 `setPosition(player : int, x : float, y : float)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 좌표를 지정하는 메서드입니다.
 
 ### `setX`
@@ -840,42 +994,42 @@
 `setGravityX(player : int, gravityX : float)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 X 중력을 지정하는 메서드입니다.
 
 ### `setGravityY`
 `setGravityY(player : int, gravityY : float)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 Y 중력을 지정하는 메서드입니다.
 
 ### `setRadius`
 `setRadius(player : int, r : float)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 반지름을 지정하는 메서드입니다.
 
 ### `setBcoeff`
 `setBcoeff(player : int, b : float)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 바운스를 지정하는 메서드입니다.
 
 ### `setInvMass`
 `setInvMass(player : int, m : float)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 역질량을 지정하는 메서드입니다.
 
 ### `setDamping`
 `setDamping(player : int, d : float)`
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 제동을 지정하는 메서드입니다.
 
 ### `setAvatar`
@@ -908,7 +1062,10 @@
 * 플레이어의 채팅 마크를 갱신하는 메서드입니다.
 
 ### `updatePlayers`
-`updatePlayers(player : PlayerObject)`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `updatePlayers(player : PlayerObject)` |
+|   8(2.2.0)~    | `updatePlayers(player : int)` |
 * 플레이어의 개인 ID를 갱신하는 메서드입니다.
 * `members`의 값을 제어합니다.
 
@@ -938,7 +1095,7 @@
 
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   7(2.1.0)    |   7(2.1.0)    |
+|   7(2.1.0)    |   8(2.2.0)    |
 
 랭킹 및 전적 시스템의 작동 기반 클래스입니다.
 
@@ -1141,7 +1298,7 @@
 
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   5(2.0.0)    |   7(2.1.0)    |
+|   5(2.0.0)    |   8(2.2.0)    |
 
 날짜 및 시간과 관련된 클래스입니다.
 ### `getDate`
@@ -1169,7 +1326,7 @@
 
 | 최소 지원 레벨 | 권장 지원 레벨 |
 | ------------- | ------------- |
-|   5(2.0.0)    |   7(2.1.0)    |
+|   5(2.0.0)    |   8(2.2.0)    |
 
 * 내부 시스템 또는 서버 초기화를 담당하는 클래스입니다.
 * **절대 임의로 값을 수정하거나 변경해서는 안 됩니다.**
@@ -1199,7 +1356,9 @@
 * 서버 초기화 여부를 확인하는 메서드입니다.
 
 ### `getVersionRoom`
+
 ### `getVersionUMUX`
+
 ### `getSecurityPatchLevel`
 
 ### `setInit`
@@ -1217,19 +1376,36 @@
 * UMUX 보안 패치 수준이 포함됩니다.
 * **절대 임의로 값을 수정하거나 변경해서는 안 됩니다.**
 
+### `showPlayerInfo`
+`showPlayerInfo(player : int)`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+
+* 플레이어의 ID 및 닉네임을 반환하는 메서드입니다.
+
 </details>
 
 ##
 <details>
     <summary>기타</summary>
 
-### `var commands : []commandsObject`
+### `commands : []commandsObject`
+`var commands : []commandsObject`
 * 명령어 대응을 담당하는 변수입니다.
 
-### `const maps : []stadiumObject`
+### `maps : []stadiumObject`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `const maps : []stadiumObject` |
+|   8(2.2.0)~    | `function maps : []stadiumObject` |
 * 시스템 내장 맵 데이터를 저장하는 변수입니다.
 
-### `const mapsName : []string`
+### `mapsName : []string`
+|    API 레벨    |     형식       |
+| -------------- | ------------- |
+|   ~7(2.1.0)    | `const mapsName : []string` |
+|   8(2.2.0)~    | `function mapsName : []string` |
 * 시스템 내장 맵의 이름 데이터를 저장하는 변수입니다.
 
 </details>
