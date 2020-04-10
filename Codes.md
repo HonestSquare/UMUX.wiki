@@ -974,18 +974,18 @@
 |   7(2.1.0)    |   8(2.2.0)    |
 * 플레이어의 좌표를 지정하는 메서드입니다.
 
-### `setX`
+### `setPosX`
 |    API 레벨    |     형식       |
 | -------------- | ------------- |
-|   ~6(2.0.1)    | `setPosX(player : PlayerObject, msg : float)` |
+|   ~6(2.0.1)    | `setX(player : PlayerObject, msg : float)` |
 |   7(2.1.0)~    | `setPosX(player : int, x : float)` |
 * 플레이어의 X좌표를 지정하는 메서드입니다.
 * API 레벨 6(2.0.1) 이전에는 소수점 아래 5자리까지만 인식합니다.
 
-### `setY`
+### `setPosY`
 |    API 레벨    |     형식       |
 | -------------- | ------------- |
-|   ~6(2.0.1)    | `setPosY(player : PlayerObject, msg : float)` |
+|   ~6(2.0.1)    | `setY(player : PlayerObject, msg : float)` |
 |   7(2.1.0)~    | `setPosY(player : int, x : float)` |
 * 플레이어의 Y좌표를 지정하는 메서드입니다.
 * API 레벨 6(2.0.1) 이전에는 소수점 아래 5자리까지만 인식합니다.
