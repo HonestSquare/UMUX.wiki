@@ -1,5 +1,5 @@
 #### [🌐Home](https://github.com/HonestSquare/UMUX/wiki)
-#### [🔔News](https://github.com/HonestSquare/UMUX/wiki/UMUX-Updates-&-Versions)
+#### [🔔News](https://github.com/HonestSquare/UMUX/wiki/UMUX-News)
 #### [⚙Codes](https://github.com/HonestSquare/UMUX/wiki/Codes)
 #### [🗝User Guidelines](https://github.com/HonestSquare/UMUX/wiki/UMUX-User-Guidelines)
 #### [🛠Beta Program](https://github.com/HonestSquare/UMUX/wiki/UMUX-Beta-Program)
