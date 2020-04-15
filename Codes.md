@@ -405,7 +405,7 @@
 ### `updatePassword`
 `updatePassword(pass: string)`
 * 비밀번호를 갱신하는 메서드입니다.
-* `password`의 값을 제어합니다.
+* `PASSWORD`의 값을 제어합니다.
 
 ### `releaseMute`
 `releaseMute(player: PlayerObject)`
