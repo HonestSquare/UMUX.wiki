@@ -1366,6 +1366,8 @@
 ### `setInit`
 * 서버를 초기화하는 메서드입니다.
 * `initialized`의 값을 제어합니다.
+* 서버 초기화 후, 알림 메시지를 출력합니다.
+* API 8(2.2.0) 이후에는 서버 정보를 추가적으로, 간략하게 출력합니다.
 
 ### `setLine`
 `setLine(amount : string, line : int)`
