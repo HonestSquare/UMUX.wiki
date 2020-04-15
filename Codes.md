@@ -1369,6 +1369,16 @@
 * 서버 초기화 후, 알림 메시지를 출력합니다.
 * API 8(2.2.0) 이후에는 서버 정보를 추가적으로, 간략하게 출력합니다.
 
+### `setRequireRecaptcha`
+`setRequireRecaptcha(isActive : bool)`
+| 최소 지원 레벨 | 권장 지원 레벨 |
+| ------------- | ------------- |
+|   8(2.2.0)    |   8(2.2.0)    |
+
+* **API 레벨 8(2.2.0 r4) 및 2020.04.15 보안 패치부터 지원합니다.**
+* Recaptcha를 설정하는 메서드입니다.
+* `isActive`의 값이 `true`이면 활성화, `false`이면 비활성화합니다.
+
 ### `setLine`
 `setLine(amount : string, line : int)`
 * 숫자의 자릿수를 교정하는 메서드입니다.
