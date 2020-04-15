@@ -161,6 +161,8 @@
 | ------------- | ------------- |
 |   5(2.0.0)    |   8(2.2.0)    |
 * 서버 가동 직후 링크가 생성될 시점에 호출되는 메서드입니다.
+* API 레벨 8(2.2.0) 이후에는 서버가 재가동될 때, 서버 복구 메시지가 출력됩니다.
+* API 레벨 8(2.2.0 r4) 이후에는 서버가 재가동될 때, reCAPTCHA가 활성화됩니다.
 
 ### `onKickRateLimitSet`
 `onKickRateLimitSet(min : int, rate : int, brust : int, player : PlayerObject)`
