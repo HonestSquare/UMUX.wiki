@@ -5,6 +5,19 @@
     <summary>2020년</summary>
 <H2> 4월
  <H3> 04/15
+  <H4>마이너 업데이트가 배포되었습니다. 
+
+![](https://cafeptthumb-phinf.pstatic.net/MjAyMDA0MTVfNTMg/MDAxNTg2OTQyMzkxNTk4.AZiNdOtLbEtAWYc3e46cNLHN6iBBWzLV-3Kmp6CLzwYg.5wtiRwLEh8k75eQVw9d-Moc1fZN7kd91pZt_wHy7gDYg.PNG/1231241341343.png?type=w740)
+| 업데이트 내역 | API 레벨(적용 버전) |
+|---------------|--------------------|
+| 사용성/버그 개선 | 8(2.2.0) |
+
+  <H4>신규 보안 패치가 배포되었습니다. 
+
+| 보안 패치 수준 | API 레벨(적용 버전) |
+|---------------|--------------------|
+| 2020.04.15 | 5(2.0.0), 6(2.0.1), 7(2.1.0), 8(2.2.0) |
+
  <H3> 04/01
   <H4>마이너 업데이트가 배포되었습니다. 
 
