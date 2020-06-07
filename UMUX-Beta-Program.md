@@ -126,4 +126,6 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 | --- | --- | --- |
 | - | 9 | [Dev 1](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d1) |
 
+곧 공개됩니다.
+
 </details>
