@@ -1412,14 +1412,14 @@
 |    API 레벨    |     형식       |
 | -------------- | ------------- |
 |   ~7(2.1.0)    | `const maps : []stadiumObject` |
-|   8(2.2.0)~    | `function maps : []stadiumObject` |
+|   8(2.2.0)~    | `var maps : []stadiumObject` |
 * 시스템 내장 맵 데이터를 저장하는 변수입니다.
 
 ### `mapsName : []string`
 |    API 레벨    |     형식       |
 | -------------- | ------------- |
 |   ~7(2.1.0)    | `const mapsName : []string` |
-|   8(2.2.0)~    | `function mapsName : []string` |
+|   8(2.2.0)~    | `var mapsName : []string` |
 * 시스템 내장 맵의 이름 데이터를 저장하는 변수입니다.
 
 </details>
