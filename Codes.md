@@ -1263,6 +1263,7 @@
 ### `getDiscColor`
 `getDiscColor(index : int)`
 * 디스크의 색상을 구하는 메서드입니다.
+* 10진수의 값으로 반환합니다.
 
 ### `getDiscColMask`
 `getDiscColMask(index : int)`
