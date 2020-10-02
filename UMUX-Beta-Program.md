@@ -138,10 +138,53 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 <details>
     <summary>UMUX C</summary>
 
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2020.06.07 | 9 | [Dev 1](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d1) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2020.07.09 | 9 | [Dev 2](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d2) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2020.07.11 | 9 | [Dev 3](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d3) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2020.08.18 | 9 | [Dev 4](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d4) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2020.09.21 | 9 | [Dev 5](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d5) |
+
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
-| - | 9 | [Dev 1](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d3) |
+| 2020.10.02 | 9 | Beta 1 |
 
-곧 공개됩니다.
+다음과 같은 기능 추가 및 변동 사항이 있습니다.
+- 유니버셜 메시지 추가
+- 글꼴 색상 추가
+- 글꼴 양식 추가
+- 알림 메시지 소리 지정 메서드 추가
+- 장기 비활동 플레이어 감지 시스템 추가
+- 오류 시스템 추가
+- 서버 초기화 중 비번 설정 시 비번 안내창 추가
+- 어시스트 점수 정보 추가
+- 플레이어 상세정보 출력 메서드 추가
+- 플레이어 재정렬 메서드 추가
+- 명령어 시스템 개선
+- 외부 메시지 기능 개선
+- 알림 메시지 가독성 개선
+- 상세정보 메시지 가독성 개선
+- 도움말 가독성 개선
+- 채팅 금지 시스템 개선
+- 득점 시스템 개선
+- 플레이어 다중 접속 감지 시스템 개선
+- 플레이어 사칭 감지 시스템 개선
+- 슈퍼/블랙리스트 시스템 개선
+- 서버 접속자 인원 계산 알고리즘 개선
+- 로그 메시지 가독성 개선
+- 코드 가독성 개선
 
 </details>
