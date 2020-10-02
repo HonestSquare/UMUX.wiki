@@ -160,7 +160,7 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
-| 2020.10.02 | 9 | [Beta 1](https://github.com/HonestSquare/UMUX/blob/master/UMBP/UMUX%20BOT%20BETA(apiLev_9))(3.0_b1) |
+| 2020.10.02 | 9 | [Beta 1](https://github.com/HonestSquare/UMUX/blob/master/UMBP/UMUX%20BOT%20BETA(apiLev_9).js)(3.0_b1) |
 
 다음과 같은 기능 추가 및 변동 사항이 있습니다.
 - 유니버셜 메시지 추가
