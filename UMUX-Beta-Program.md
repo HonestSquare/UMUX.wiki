@@ -24,20 +24,18 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 </details>
 
 ## 3. UMUX 버전 및 기반임을 표기
-> NC.announce(NC.info() + "봇방입니다." + "(Based on UMUX)", null, "green", 5, 3);
-
-> NC.announce(SYS.showInfo() + CM.recommendCom("관련", "!help"), null, "green", 5, 3);
+> NC.info("봇방입니다." + SYS.newLine + "릴리스 날짜: 2020.06.07 | " + SYS.showInfo() + SYS.newLine + "Powered by UMUX", null, "!help");
 
 
 ## 4. UMUX Beta Program임을 확인할 수 있게 방제에도 표기
 아래는 예시입니다. 
-> roomName: "[UMBP] 핫휴 3ㄷ3"
+> const ROOMNAME = "[UMBP] 핫휴 3ㄷ3"
 
-> roomName: "[UMUX BETA] 핫휴 3ㄷ3"
+> const ROOMNAME = "[UMUX BETA] 핫휴 3ㄷ3"
 
 
 ## 5. dev 변수의 값은 항상 `true`로 설정해두기
-> var dev = true;
+> const DEV = true;
 
 ## 6. 기타
 그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/blob/master/LICENCE) 확인하십시오.
@@ -142,7 +140,7 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
-| - | 9 | [Dev 1](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d1) |
+| - | 9 | [Dev 1](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d3) |
 
 곧 공개됩니다.
 
