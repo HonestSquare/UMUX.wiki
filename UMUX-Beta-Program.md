@@ -14,7 +14,6 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 * const ROOMNAME
 * const MAXPLAYERS
 * const PLAYERNAME
-* const PUBLIC
 * const TOKEN
 * const NOPLAYER
 * const PASSWORD
