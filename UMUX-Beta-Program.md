@@ -9,7 +9,7 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 ## 1. 원저작자 표기
 ## 2. 재배포 및 코드 수정 금지
 <details>
-    <summary>2-1. 예외사항</summary>
+    <summary>2-1. 예외사항(수정만 해당)</summary>
 
 * const ROOMNAME
 * const MAXPLAYERS
