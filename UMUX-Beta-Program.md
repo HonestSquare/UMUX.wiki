@@ -42,13 +42,13 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 
 # 목록
 <details>
-    <summary>UMUX 1.0 A</summary>
+    <summary>UMUX A</summary>
 
-* UMBP 미지원 버전입니다.
+* UMBP 미실시 버전입니다.
 </details>
 
 <details>
-    <summary>UMUX 2.0 B</summary>
+    <summary>UMUX B</summary>
 
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
