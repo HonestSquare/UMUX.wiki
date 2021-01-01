@@ -2,8 +2,19 @@
 * UMUX의 버전별 업데이트 상세 내역은 [[여기를 열람|https://github.com/HonestSquare/UMUX/wiki/UMUX-Changelogs]]하십시오.
 
 <details>
+    <summary>2021년</summary>
+<H2> 1월
+</details>
+
+<details>
     <summary>2020년</summary>
 <H2> 12월
+ <H3> 12/31
+  <H4>UMBP가 업데이트되었습니다.
+
+| 보안 패치 수준 | API 레벨(단계) |
+|---|---|
+| 2021.01.01 | 9(Beta 4) |
  <H3> 12/09
   <H4>신규 보안 패치가 배포되었습니다. 
 
