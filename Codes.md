@@ -884,6 +884,13 @@
 `initMember(data : PlayerObject)`
 * `members` 객체를 초기화하는 메서드입니다.
 
+### `initBlacklist`
+`initBlacklist(sp : bool, name : string, adrs : int)`
+* 블랙리스트 객체를 초기화하는 메서드입니다.
+* `sp`의 값이 `true`이면 슈퍼 블랙리스트, `false`이면 일반 블랙리스트로 등록됩니다.
+* `name`의 인자값은 플레이어 이름입니다.
+* `adrs`의 인자값은 플레이어의 공용 주소입니다.
+
 ### `getLocalId`
 `getLocalId(Publicid : int)`
 * 플레이어의 개인 ID를 구하는 메서드입니다.
