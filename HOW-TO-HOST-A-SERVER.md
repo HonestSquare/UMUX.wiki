@@ -1,5 +1,5 @@
-# 서버는 어떻게 가동하나요?
-UMUX는 수동방식 기반의 서버를 지원합니다.
+# 개요
+본 문서는 UMUX 서버 생성 방법을 다루고 있습니다.
 다음 단계에 따라 진행하십시오.
 
 서버 운영에 앞서, [UMUX 정책(사용자 가이드라인)](https://github.com/HonestSquare/UMUX/wiki/UMUX-User-Guidelines)도 확인해 보세요.
