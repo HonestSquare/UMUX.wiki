@@ -1,6 +1,8 @@
+# 개요
 * UMUX의 각종 소식들을 전달하는 문서입니다.
 * UMUX의 버전별 업데이트 상세 내역은 [[여기를 열람|https://github.com/HonestSquare/UMUX/wiki/UMUX-Changelogs]]하십시오.
 
+# 본문
 <details>
     <summary>2021년</summary>
 <H2> 1월
