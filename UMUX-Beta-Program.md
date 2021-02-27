@@ -1,6 +1,5 @@
+# 개요
 ![](https://cafeptthumb-phinf.pstatic.net/MjAyMDExMDhfMjIx/MDAxNjA0ODQ3MTYzMzg3.1pw-vI01t9a2urMjYYC-NnY5JE4ljGHuyZsyXFhuGNAg.KpKgRA-uw7oHMj4g3Mbz5nI_k1NjZ5HSFQ84jdVtko0g.PNG/UMBP_256.png?type=w800)
-
-***
 
 UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행하고 있는 한국어화 유즈맵 봇방 프로젝트의 일환으로, 사용자 인터페이스(UI)뿐만 아니라 플레이의 매사 모든 순간까지 아우르는 사용자 경험(UX)을 보다 빠르게 신버전을 체험해 볼 수 있는 프로그램입니다.
 
