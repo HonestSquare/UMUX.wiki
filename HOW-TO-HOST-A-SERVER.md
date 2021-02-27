@@ -2,8 +2,10 @@
 본 문서는 UMUX 서버 생성 방법을 다루고 있습니다.
 다음 단계에 따라 진행하십시오.
 
+# 유의사항
 서버 운영에 앞서, [UMUX 정책(사용자 가이드라인)](https://github.com/HonestSquare/UMUX/wiki/UMUX-User-Guidelines)도 확인해 보세요.
 
+# 본문
 ## 1. 서버 호스팅 페이지를 접속합니다.
 ![이 사진을 참고하십시오](https://cafeptthumb-phinf.pstatic.net/MjAyMDAyMjNfNzIg/MDAxNTgyNDMwMjIwNjAy.-ESxovi9YDwOgb5gBJF4aEqwcoIZ59O47ZD2yZ9FpNUg.q_rUt85oz4KHeU5kMe0JZCtU_t2OO_1-DiKv3lYGPx0g.PNG/111111111111111111111111111111111111111.png?type=w740)
 
