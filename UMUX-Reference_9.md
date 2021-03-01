@@ -1,6 +1,14 @@
 # 개요
 * `Ctrl` + `F`를 통해 개별 열람이 가능합니다.
-
+on~ 
+init 
+is(has) get 
+set 
+add 
+update check 
+clear delete reset 
+show
+etc...
 
 ##
 <details>
