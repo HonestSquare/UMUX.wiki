@@ -123,9 +123,9 @@
 * 선두자 갱신을 위해 `Scores` 클래스의 `updateTouchedList()` 메서드를 호출합니다.
 * 장기 무응답 플레이어 판정을 위해 `GameManger` 클래스의 `checkAfkPlayer()` 메서드를 호출합니다.
 * `timeLimit` 변수의 값이 1 미만인 경우, 처리를 중단하고 `false`의 값으로 반환합니다.
-* `currentTime` 변수의 값이 `lastTimeNotified`와 초 단위로 변환한 `timeLimit`를 가산한 값보다 초과된 경우, 
+* `currentTime`과 `lastTimeNotified`를 감산한 값보다 초 단위로 변환한 `timeLimit`보다 초과된 경우, 
 `currentTime`의 값을 `lastTimeNotified` 변수에 대입한 뒤에 `true`의 값으로 반환합니다.
-* `timeLimitReached` 변수의 값이 `false`이며 `currentTime`의 값이 초 단위로 변환한 `timeLimit`보다 크거나 같은 경우, 
+* `timeLimitReached` 변수의 값이 `false`이며 `currentTime`과 `lastTimeNotified`를 감산한 값보다 초 단위로 변환한 `timeLimit`보다 크거나 같은 경우, 
 `true`의 값을 `timeLimitReached` 변수에 대입한 뒤에 `true`의 값으로 반환합니다.
 
 </details>
