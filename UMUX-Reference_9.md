@@ -105,8 +105,8 @@
 * 게임 제어를 시작하는 상수 메서드입니다.
 * `gameStats` 변수의 값을 변경합니다.
 * `countMatch` 변수의 값을 변경합니다.
-* `firstTimeNotified`에 `0`의 값을 대입합니다.
-* `lastTimeNotified`에 `0`의 값을 대입합니다.
+* `firstTimeNotified` 변수의 값을 초기화합니다.
+* `lastTimeNotified` 변수의 값을 초기화합니다.
 * `timeLimitReached`에 `false`의 값을 대입합니다.
 * 선두자 데이터베이스를 모두 지우기 위해 `Scores` 클래스의 `clearTouchedList()` 메서드를 호출합니다.
 * 모든 플레이어의 마지막 활동 시간을 저장하기 위해 `Player` 클래스의 `updateTime()` 메서드를 호출합니다.
