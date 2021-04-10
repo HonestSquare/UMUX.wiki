@@ -258,4 +258,14 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 
 </details>
 
+<details><summary>🔧리비전 3</summary>
+
+다음과 같은 업데이트 내역이 있습니다.
+- `GameManager` 클래스의 `handleGameTick()` 메서드에서 논리 구조가 의도된 설계대로 진행되지 않던 문제 해결
+- `GameManager` 클래스의 `handleGameStart()` 메서드에서 `firstTimeNotified` 및 `lastTimeNotified` 대입값 수정
+
+보안 패치 수준: 2021.03.01 | 빌드 일짜: 2021.04.07
+
+</details>
+
 </details>
