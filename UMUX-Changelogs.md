@@ -277,4 +277,16 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 
 </details>
 
+<details><summary>🔧리비전 5</summary>
+
+다음과 같은 업데이트 내역이 있습니다.
+- 2021년 6월 1일 보안 패치 적용
+- `Administration` 클래스의 `onPlayerAdminChange()` 메서드에서 일부 과정이 의도된 설계대로 진행되지 않던 문제 해결
+- `Administration` 클래스의 `clearPassword()` 메서드에서 항상 고정된 내용의 메시지를 출력하던 문제 해결
+- `Notification` 클래스의 `extMsg()` 메서드에서 제목 메시지가 `delay` 값에 따라 올바르게 지연 출력하지 않던 문제 해결
+
+보안 패치 수준: 2021.06.01 | 빌드 일짜: 2021.06.01
+
+</details>
+
 </details>
