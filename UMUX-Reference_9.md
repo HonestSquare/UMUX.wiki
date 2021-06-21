@@ -205,6 +205,7 @@
 * `player`의 인자값은 플레이어 객체입니다.
 * `gameStats` 변수의 값을 변경합니다.
 * 그래픽 유저 인터페이스를 갱신하기 위해 `IoSystem` 클래스의 `updateWebGUI()` 메서드를 호출합니다.
+* (리비전 6~)경기 미진행 중, 장기 무응답 플레이어 판정을 위해 `GameManger` 클래스의 `checkAfkPlayer()` 메서드를 호출합니다.
 
 </details>
 
@@ -1657,6 +1658,17 @@
 * 권한이 없는 경우, 처리를 중단하고 반환합니다.
 * `GameManager` 클래스의 `isRecording` 변수의 값이 `true`인 경우, `stopRecording()` 메서드를 호출합니다.
 * `GameManager` 클래스의 `isRecording` 변수의 값이 `false`인 경우, `startRecording()` 메서드를 호출합니다.
+
+</details>
+
+<details><summary>(리비전 6~)comRecaptcha</summary>
+
+`comRecaptcha(player : PlayerObject.id, msg : string, type : bool) : bool`
+* reCAPTCHA 설정 명령어를 처리하는 메서드입니다.
+* `player`의 인자값은 플레이어의 공용 ID입니다.
+* `type`의 값이 1인 경우, 도움말을 실행합니다.
+* 권한이 없는 경우, 처리를 중단하고 반환합니다.
+* reCAPTCHA 적용 값을 반영하기 위해 `IoSystem` 클래스의 `setRequireRecaptcha()` 메서드를 호출합니다.
 
 </details>
 
@@ -3143,7 +3155,7 @@
 
 `const c(msg : string, target : PlayerObject.id | teamID | string)`
 * 로그 메시지를 입출력 하는 상수 메서드입니다.
-<p align="left"><img src="https://blogfiles.pstatic.net/MjAyMTAzMjJfMjg3/MDAxNjE2NDA0MTA4OTMz.8GI_kxqc3korxxAn5eO5WNBxudgr-MPyGimY1ufU1j0g.HiPKIbY1lo_Kl1TodZN9j6lRAcezZVPP1DbkM-p0MeUg.PNG.tjdals1413/1234.png"/></p>
+<p align="left"><img src="https://blogfiles.pstatic.net/MjAyMTA2MjFfNzQg/MDAxNjI0MjY3MjgzOTE3.22Hp6cjEGfyTRPc0v3Uu5vzQpOOxnB74nhth1FibVi8g.40m0ItLsUJzjtDCXTKE-9Bx25ztJLDeyZi56kIclfOog.PNG.tjdals1413/12312312312.png?type=w2"/></p>
 
 * `IoSystem` 클래스의 `print()` 메서드를 호출합니다.
 </details>
