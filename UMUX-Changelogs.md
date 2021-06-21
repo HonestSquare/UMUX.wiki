@@ -289,4 +289,16 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 
 </details>
 
+<details><summary>🔧리비전 6</summary>
+
+다음과 같은 업데이트 내역이 있습니다.
+- `Commands` 클래스에 `comRecaptcha()` 메서드 추가
+- `GameManager` 클래스의 `onGamePause()` 메서드에서 장기 무응답 플레이어 판정 설계 추가
+- `Commands` 클래스의 `joinGame()` 메서드에서 설계 개선
+- `Commands` 클래스의 `comRecording()` 메서드에서 최고 권한이 아닌 보조 권한을 가진 플레이어가 접근할 수 있던 문제 해결
+
+보안 패치 수준: 2021.06.01 | 빌드 일짜: 2021.06.21
+
+</details>
+
 </details>
