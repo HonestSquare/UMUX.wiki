@@ -301,4 +301,18 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 
 </details>
 
+<details><summary>🔧리비전 7</summary>
+
+다음과 같은 업데이트 내역이 있습니다.
+- `Administration` 클래스의 `getMaxAdmin()` 인자 값 전달 구조 변경
+- `Administration` 클래스에 `setTeamsLock()` 메서드에서 제목 아이콘이 모든 상황에서 동일하게 출력되던 문제 해결
+- `Administration` 클래스의 `deleteSubAdmin()` 메서드가 의도된 설계대로 진행되지 않던 문제 해결
+- `Administration` 클래스의 `deleteSubAdmin()` 메서드에서 로그 메시지가 출력되지 않던 문제 해결
+- `Administration` 클래스의 `deleteSubAdmin()` 메서드 처리 직후 Web 기반 GUI 데이터베이스 갱신 설계 추가
+- `Commands` 클래스의 `joinGame()` 메서드에서 불필요한 인자 값 전달 설계 제거
+
+보안 패치 수준: 2021.06.01 | 빌드 일짜: 2021.08.24
+
+</details>
+
 </details>
