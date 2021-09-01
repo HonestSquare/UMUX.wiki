@@ -315,4 +315,17 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 
 </details>
 
+<details><summary>🔧리비전 8</summary>
+
+다음과 같은 업데이트 내역이 있습니다.
+- 2021년 9월 1일 보안 패치 적용
+- `GameManager` 클래스의 `onGamePause()` 코드 최적화
+- `GameManager` 클래스의 `onGameUnpause()` 코드 최적화
+- `Administration` 클래스의 `onPlayerAdminChange()` 코드 최적화
+- `Administration` 클래스의 `unmutePlayer()` 코드 최적화
+
+보안 패치 수준: 2021.09.01 | 빌드 일자: 2021.09.01
+
+</details>
+
 </details>
