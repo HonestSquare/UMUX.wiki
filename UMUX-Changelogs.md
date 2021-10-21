@@ -328,4 +328,16 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 
 </details>
 
+<details><summary>🔧리비전 9</summary>
+
+다음과 같은 업데이트 내역이 있습니다.
+- `Administration` 클래스의 `unmutePlayer()` 코드 최적화
+- `Commands` 클래스의 `comKick()` 메서드에서 항상 고정된 양식으로 문구를 출력하던 문제 해결
+- `Player` 클래스의 `setBcoeff()` 메서드에서 의도된 설계대로 처리되지 않던 문제 해결
+- `Player` 클래스의 `updateAccount()` 메서드에서 시간 동기화 설계 추가
+
+보안 패치 수준: 2021.09.01 | 빌드 일자: 2021.10.21
+
+</details>
+
 </details>
