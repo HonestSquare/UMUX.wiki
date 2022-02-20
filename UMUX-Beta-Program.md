@@ -238,3 +238,9 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 
 
 </details>
+
+
+<details>
+    <summary>UMUX D</summary>
+
+</details>
