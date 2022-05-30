@@ -39,21 +39,20 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/blob/master/LICENCE) 확인하십시오.
 
 
-# 목록
-<details>
-    <summary>UMUX A</summary>
+# 7. 목록
+## 7-1. UMUX A
 
 * UMBP 미실시 버전입니다.
-</details>
 
-<details>
-    <summary>UMUX B</summary>
-
+## 7-2. UMUX B
+### 7-2-1. Beta 1
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.09.21 | [Beta 1](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t1))(2.0.0_t1) |
 
-다음과 같은 기능 추가 및 변동 사항이 있습니다.
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
 - 서버의 임의 지정 지리적 위치 지정 옵션 추가
 - 경기 중 플레이어 좌표값 계산 및 반환 기능 추가
 - 킥 제한 설정 명령어 감지 기능 추가
@@ -67,12 +66,15 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - 득점 메시지 개선
 - 보안 개선
 - 가독성 개선
+</details>
 
+### 7-2-2. Beta 2
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.11.17 | [Beta 2](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t2))(2.0.0_t2) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
 
-다음과 같은 기능 추가 및 변동 사항이 있습니다.
 - 맵 고정 기능 추가(기본맵 한정)
 - 등번호 초기화 명령어 추가
 - 채팅 금지 메시지 추가
@@ -83,12 +85,15 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - 도움말 가독성 개선
 - 코드 가독성 개선
 - 보안 개선
+</details>
 
+### 7-2-3. Beta 3
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.11.30 | [Beta 3](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t3))(2.0.0_t3) 
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
 
-다음과 같은 기능 추가 및 변동 사항이 있습니다.
 - 플레이어 공용 주소 시스템 추가
 - 채팅 금지 상태에서 명령어 입력 지원
 - 참여 인원이 10명 이상일 때, 채팅 메시지 가독성 개선
@@ -97,12 +102,16 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - 득점 메시지 가독성 개선 
 - 로그 메시지 가독성 개선
 - 간간히 퇴장 기록이 남지 않았던 문제 개선
+</details>
 
+### 7-2-4. Beta 4
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.12.12 | [Beta 4](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t4))(2.0.0_t4) |
 
-다음과 같은 기능 추가 및 변동 사항이 있습니다.
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
 - 플레이어 공용 아이디 시스템 추가
 - 플레이어 다중 접속 감지 시스템 추가
 - 공 좌표 계산 기능 추가
@@ -111,12 +120,15 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - 날짜 표시 형식 개선
 - 로그 메시지 가독성 개선
 - 코드 가독성 개선
+</details>
 
+### 7-2-5. Beta 5
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.12.22 | [Beta 5](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t5))(2.0.0_t5) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
 
-다음과 같은 기능 추가 및 변동 사항이 있습니다.
 - 슈퍼 블랙리스트 시스템 추가
 - 플레이어 정보 목록 출력 명령어 추가
 - 일부 도움말 추가 및 개선
@@ -133,8 +145,7 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - 코드 가독성 개선
 </details>
 
-<details>
-    <summary>UMUX C</summary>
+## 7-3. UMUX C
 
 | 빌드 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
@@ -156,11 +167,14 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 | --- | --- | --- |
 | 2020.09.21 | 9 | [Dev 5](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d5) |
 
+
+### 7-3-1. Beta 1
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2020.10.02 | 9 | [Beta 1](https://github.com/HonestSquare/UMUX/blob/master/UMBP/UMUX%20BOT%20BETA(apiLev_9).js)(3.0_b1) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
 
-다음과 같은 기능 추가 및 변동 사항이 있습니다.
 - 유니버셜 메시지 추가
 - 글꼴 색상 추가
 - 글꼴 양식 추가
@@ -184,13 +198,15 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - 서버 접속자 인원 계산 알고리즘 개선
 - 로그 메시지 가독성 개선
 - 코드 가독성 개선
+</details>
 
-
+### 7-3-2. Beta 2
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2020.11.01 | 9 | [Beta 2]()(3.0_b2) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
 
-다음과 같은 기능 추가 및 변동 사항이 있습니다.
 - Web 기반 로그 GUI 추가
 - 경고 메시지 추가
 - 녹화 처리 시스템 개선
@@ -203,13 +219,15 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - 플레이어 중복 접속 감지 시스템 개선
 - 최적화 개선
 - 코드 가독성 개선
+</details>
 
-
+### 7-3-3. Beta 3
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2020.11.30 | 9 | [Beta 3]()(3.0_b3) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
 
-다음과 같은 기능 추가 및 변동 사항이 있습니다.
 - 관리자 인원 계산 기능 추가
 - 서버 시작 시간 표기 추가
 - 실시간 좌석 GUI 추가
@@ -222,25 +240,26 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 - 번역 개선
 - 최적화 개선
 - 코드 가독성 개선
+</details>
 
-
+### 7-3-4. Beta 4
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2020.12.31 | 9 | [Beta 4]()(3.0_b4) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
 
-다음과 같은 기능 추가 및 변동 사항이 있습니다.
 - 맵 고정 기능 추가
 - 득점 시스템 개선
 - 명령어 시스템 개선
 - 서버 정보 GUI 개선
 - 최적화 개선
 - 코드 가독성 개선
-
-
 </details>
 
+## 7-4. UMUX D
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| - | 10 | Dev 1(4.0_d1) |
 
-<details>
-    <summary>UMUX D</summary>
-
-</details>
+곧 공개됩니다
