@@ -325,7 +325,6 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `Administration` 클래스의 `unmutePlayer()` 코드 최적화
 
 보안 패치 수준: 2021.09.01 | 빌드 일자: 2021.09.01
-
 </details>
 
 <details><summary>🔧리비전 9</summary>
@@ -337,7 +336,6 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `Player` 클래스의 `updateAccount()` 메서드에서 시간 동기화 설계 추가
 
 보안 패치 수준: 2021.09.01 | 빌드 일자: 2021.10.21
-
 </details>
 
 <details><summary>🔧리비전 10</summary>
@@ -347,7 +345,15 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `TimeManager` 클래스의 `setTimeType()` 메서드를 접근할 수 없던 문제 해결
 
 보안 패치 수준: 2021.12.01 | 빌드 일자: 2021.11.28
+</details>
 
+<details><summary>🔧리비전 11</summary>
+
+다음과 같은 업데이트 내역이 있습니다.
+- 2022년 6월 1일 보안 패치 적용
+- `GameManager` 클래스의 `onStadiumChange()` 메서드에 특정한 이름을 가진 경기장의 실행을 막는 설계 추가
+
+보안 패치 수준: 2022.06.01 | 빌드 일자: 2022.05.25
 </details>
 
 </details>
