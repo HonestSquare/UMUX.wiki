@@ -1,28 +1,30 @@
 # 개요
 ![](https://cafeptthumb-phinf.pstatic.net/MjAyMDExMDhfMjIx/MDAxNjA0ODQ3MTYzMzg3.1pw-vI01t9a2urMjYYC-NnY5JE4ljGHuyZsyXFhuGNAg.KpKgRA-uw7oHMj4g3Mbz5nI_k1NjZ5HSFQ84jdVtko0g.PNG/UMBP_256.png?type=w800)
 
-UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행하고 있는 한국어화 유즈맵 봇방 프로젝트의 일환으로, 사용자 인터페이스(UI)뿐만 아니라 플레이의 매사 모든 순간까지 아우르는 사용자 경험(UX)을 보다 빠르게 신버전을 체험해 볼 수 있는 프로그램입니다.
+UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험해 볼 수 있는 프로그램입니다.
 
 # 유의사항
 본 베타 프로그램에 참가 및 이용하라면 다음과 같은 조건에 따라야 합니다.
 ## 1. 원저작자 표기
-## 2. 재배포 및 코드 수정 금지
+## 2. 재배포 및 수정 금지
 <details>
     <summary>2-1. 예외사항(수정만 해당)</summary>
 
 * const ROOMNAME
-* const MAXPLAYERS
-* const PLAYERNAME
+* const DESCRIPTION
+* const MAXLIMIT
+* const HOSTNAME
+* const PUBLIC
 * const TOKEN
 * const NOPLAYER
-* const PASSWORD
-* const CODE
+* const REGION_CODE
 * const LAT
 * const LON
+* let PASSWORD
 </details>
 
-## 3. UMUX 버전 및 기반임을 표기
-> NC.info("봇방입니다." + SYS.newLine + "릴리스 날짜: 2020.06.07 | " + SYS.showInfo() + SYS.newLine + "Powered by UMUX", null, "!help");
+## 3. UMUX 버전 표기
+> NC.info("봇방", DESCRIPTION + SYS.newLine + "릴리스 날짜: 2021.03.23" + ' | ' + SYS.showInfo(), null, "!help");
 
 
 ## 4. UMUX Beta Program임을 확인할 수 있게 방제에도 표기
@@ -32,8 +34,8 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 > const ROOMNAME = "[UMUX BETA] 핫휴 3ㄷ3"
 
 
-## 5. dev 변수의 값은 항상 `true`로 설정해두기
-> const DEV = true;
+## 5. `isDev`의 값은 항상 `true`로 설정해두기
+> const isDev = true;
 
 ## 6. 기타
 그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/blob/master/LICENCE) 확인하십시오.
@@ -260,6 +262,60 @@ UMUX Beta Program(이하 UMBP)은 유즈맵 대표카페(이하 UM)에서 진행
 ## 7-4. UMUX D
 | 빌드 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
-| - | 10 | Dev 1(4.0_d1) |
+| 2021.11.28 | 10 | Dev 1(4.0_d1) |
 
-곧 공개됩니다
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.02.10 | 10 | Dev 6(4.0_d6) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.04.09 | 10 | Dev 8(4.0_d8) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.04.17 | 10 | Dev 9(4.0_d9) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.04.19 | 10 | Dev 10(4.0_d10) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.05.09 | 10 | Dev 11(4.0_d11) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.05.25 | 10 | Dev 12(4.0_d12) |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.05.31 | 10 | Dev 13(4.0_d13) |
+
+### 7-4-1. Beta 1
+| 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.06.01 | 10 | [Beta 1](https://github.com/HonestSquare/UMUX/tree/4c7d41dfd4100a4ec451ad0e53b73d1681a73dc6/UMBP)(4.0_b1) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
+- 녹화 중일 때 입장자에게 별도 알림 추가
+- 승률 계산 기능 추가
+- 중복 접속 알림 추가
+- 중복 채팅 감지 기능 추가
+- 권한 시스템 개선
+- 계정 시스템 개선
+- 데이터베이스 개선
+- 득실점 인식률 개선
+- 랭킹/전적 목록 가독성 개선
+- 로그 가독성 개선
+- 명령어 시스템 개선
+- 맵 목록 가독성 개선
+- 블랙리스트 시스템 개선
+- 시간 시스템 개선
+- 서버 정보 GUI 개선
+- 알림 시스템 개선
+- 채팅 시스템 개선
+- 최적화 개선
+- 코드 가독성 개선
+</details>
