@@ -319,3 +319,18 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 최적화 개선
 - 코드 가독성 개선
 </details>
+
+### 7-4-2. Beta 2
+| 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.06.13 | 10 | [Beta 2](https://github.com/HonestSquare/UMUX/tree/4c7d41dfd4100a4ec451ad0e53b73d1681a73dc6/UMBP)(4.0_b2) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
+- 타이머 기능 추가
+- 비활동 플레이어 판정 및 처리 기능 분리
+- 권한 시스템 개선
+- 득실점 시스템 개선
+- 선두 플레이어 인식률 개선
+- 코드 가독성 개선
+</details>
