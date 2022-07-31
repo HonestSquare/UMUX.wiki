@@ -368,7 +368,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 ### 7-4-5. Beta 5
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
-| 2022.07.31 | 10 | [Beta 5](https://github.com/HonestSquare/UMUX/tree/4c7d41dfd4100a4ec451ad0e53b73d1681a73dc6/UMBP)(4.0_b5) |
+| 2022.07.31 | 10 | [Beta 5](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b5.js)(4.0_b5) |
 <details>
     <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
 
