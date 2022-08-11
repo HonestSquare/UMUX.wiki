@@ -35,7 +35,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 
 
 ## 5. `isDev`의 값은 항상 `true`로 설정해두기
-> const isDev = true;
+> new IoSystem(\"v10.0\", \"2021.03.23\", >>>true<<<, false);
 
 ## 6. 기타
 그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/blob/master/LICENCE) 확인하십시오.
@@ -381,5 +381,22 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 점수 시스템 구조 변경
 - 채팅 시스템 구조 변경
 - 점수/선두자 시스템 구조 분리
+- 코드 가독성 개선
+</details>
+
+### 7-4-6. Beta 6
+| 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.08.11 | 10 | [Beta 5](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b5.js)(4.0_b6) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
+- 관리자 명단 조회 기능 추가
+- 관리 시스템 구조 변경
+- 경기 진행도 UI의 배경이 온전한 색상으로 표시되지 않던 문제 해결
+- 비밀번호, 제한 점수/시간 지정 명령어가 정상적으로 처리되지 않던 문제 해결
+- 중복 채팅 관련 기능이 정상적으로 진행되지 않던 문제 해결
+- 공백 감지 알고리즘 개선
+- 동적 권한 할당 알고리즘 개선
 - 코드 가독성 개선
 </details>
