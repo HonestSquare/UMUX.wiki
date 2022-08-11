@@ -34,7 +34,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 > const ROOMNAME = "[UMUX BETA] 핫휴 3ㄷ3"
 
 
-## 5. `isDev`의 값은 항상 `true`로 설정해두기
+## 5. `_isDev`의 값은 항상 `true`로 설정해두기
 > new IoSystem(\"v10.0\", \"2021.03.23\", >>>true<<<, false);
 
 ## 6. 기타
