@@ -35,7 +35,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 
 
 ## 5. `_isDev`의 값은 항상 `true`로 설정해두기
-> new IoSystem(\"v10.0\", \"2021.03.23\", >>>true<<<, false);
+> new GameSystem(\"v10.0\", \"2021.03.23\", >>>true<<<, false);
 
 ## 6. 기타
 그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/blob/master/LICENCE) 확인하십시오.
@@ -387,7 +387,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 ### 7-4-6. Beta 6
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
-| 2022.08.11 | 10 | [Beta 6](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b5.js)(4.0_b6) |
+| 2022.08.11 | 10 | [Beta 6](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b6.js)(4.0_b6) |
 <details>
     <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
 
@@ -398,5 +398,21 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 중복 채팅 관련 기능이 정상적으로 진행되지 않던 문제 해결
 - 공백 감지 알고리즘 개선
 - 동적 권한 할당 알고리즘 개선
+- 코드 가독성 개선
+</details>
+
+
+### 7-4-7. Beta 7
+| 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.08.23 | 10 | [Beta 7](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b7.js)(4.0_b7) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
+- 장기 대기열 명단 조회 기능 추가
+- 외부 메시지 전송 실패 문제 해결
+- 블랙리스트 초기 명단 가독성 개선
+- 일부 명령어의 처리/실행 구조 개선
+- 공백 감지 알고리즘 개선
 - 코드 가독성 개선
 </details>
