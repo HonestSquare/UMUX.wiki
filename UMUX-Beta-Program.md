@@ -415,4 +415,18 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 일부 명령어의 처리/실행 구조 개선
 - 공백 감지 알고리즘 개선
 - 코드 가독성 개선
+
+
+### 7-4-7. Beta 8
+| 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.08.29 | 10 | [Beta 8](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b8.js)(4.0_b8) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
+- 메시지 시스템 구조 개선
+- 어시스트 미판정 문제 수정
+- 플레이어 계정 시스템 구조 개선
+- 플레이어 데이터베이스 구조 개선
+- 코드 가독성 개선
 </details>
