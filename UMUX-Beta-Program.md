@@ -24,7 +24,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 </details>
 
 ## 3. UMUX 버전 표기
-> NC.info("봇방", DESCRIPTION + SYS.newLine + "릴리스 날짜: 2021.03.23" + ' | ' + SYS.showInfo(), null, "!help");
+> NC.info("봇방", DESCRIPTION + SYS.newLine + "릴리스 날짜: 2022.09.19" + ' | ' + SYS.showInfo(), null, "!help");
 
 
 ## 4. UMUX Beta Program임을 확인할 수 있게 방제에도 표기
@@ -445,5 +445,25 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 장기 비활동 플레이어 판정 구조 개선
 - 타이머 시스템 개선
 - 플레이어 퇴장 이벤트 구조 개선
+- 코드 가독성 개선
+</details>
+
+
+### 7-4-10. Beta 10
+| 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.09.19 | 10 | [Beta 10](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b10.js)(4.0_b10) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
+- 데모 모드 시스템 추가
+- 플레이어 속도/중력/좌표 수정 미적용 문제 수정
+- GUI 사용성 개선
+- 득점/인원 메시지 가독성 개선
+- 로그 출력창 가독성 개선
+- 랭킹 조회 명령어 개선
+- 블랙리스트 시스템 개선
+- 알림 시스템 구조 개선
+- 플레이어 개인 ID 알고리즘 개선
 - 코드 가독성 개선
 </details>
