@@ -24,7 +24,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 </details>
 
 ## 3. UMUX 버전 표기
-> NC.info("봇방", DESCRIPTION + SYS.newLine + "릴리스 날짜: 2022.09.19" + ' | ' + SYS.showInfo(), null, "!help");
+> NC.info("시스템", DESCRIPTION + newLine + "릴리스 날짜: " + SYS._releaseDate + ' | ' + SYS.showInfo(), null, "!link");
 
 
 ## 4. UMUX Beta Program임을 확인할 수 있게 방제에도 표기
@@ -35,7 +35,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 
 
 ## 5. `_isDev`의 값은 항상 `true`로 설정해두기
-> new GameSystem(\"v10.0\", \"2021.03.23\", >>>true<<<, false);
+> new GameSystem(\"v10.0\", \"2022.09.30\", >>>true<<<, false, false);
 
 ## 6. 기타
 그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/blob/master/LICENCE) 확인하십시오.
@@ -465,5 +465,25 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 블랙리스트 시스템 개선
 - 알림 시스템 구조 개선
 - 플레이어 개인 ID 알고리즘 개선
+- 코드 가독성 개선
+</details>
+
+
+
+### 7-4-11. Beta 11
+| 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
+| --- | --- | --- |
+| 2022.09.30 | 10 | [Beta 11](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b11.js)(4.0_b11) |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
+- 맵 교체 이벤트에서 의도된 동작으로 처리되지 않던 문제 수정
+- #ID 판별 알고리즘 개선
+- 반복 채팅 알고리즘 개선
+- 비밀번호 명령어 구조 개선
+- 일부 명령어 구조 개선
+- 유니폼 명령어 구조 개선
+- 채팅 명령어 구조 개선
+- 플레이어 전적/순위/점수 명령어 구조 개선
 - 코드 가독성 개선
 </details>
