@@ -3,9 +3,11 @@
 
 # 목록
 ## UMUX B
-* [[API 레벨 5(2.0.0)|https://github.com/HonestSquare/UMUX/wiki/Codes]]
-* [[API 레벨 6(2.0.1)|https://github.com/HonestSquare/UMUX/wiki/Codes]]
-* [[API 레벨 7(2.1.0)|https://github.com/HonestSquare/UMUX/wiki/Codes]]
-* [[API 레벨 8(2.2.0)|https://github.com/HonestSquare/UMUX/wiki/Codes]]
+* [[레벨 5(2.0.0)|https://github.com/HonestSquare/UMUX/wiki/Codes]]
+* [[레벨 6(2.0.1)|https://github.com/HonestSquare/UMUX/wiki/Codes]]
+* [[레벨 7(2.1.0)|https://github.com/HonestSquare/UMUX/wiki/Codes]]
+* [[레벨 8(2.2.0)|https://github.com/HonestSquare/UMUX/wiki/Codes]]
 ## UMUX C
-* [[API 레벨 9(3.0.0)|https://github.com/HonestSquare/UMUX/wiki/UMUX-Reference_9]]
+* [[레벨 9(3.0.0)|https://github.com/HonestSquare/UMUX/wiki/UMUX-Reference_9]]
+## UMUX D
+* [[레벨 10(4.0)|https://github.com/HonestSquare/UMUX/wiki/UMUX-Reference_10]]
