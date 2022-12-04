@@ -21,7 +21,29 @@
 * 다만 일부는 편의상을 이유로 예외 정렬한 곳도 있어, 소스 코드의 모든 객체가 위치를 이 규칙에 따라 정렬된 건 아닙니다.
 
 # 목차
+* [초기 설정](#초기-설정)
+* [경기장 초기화](#경기장-초기화)
+* [class GameManager](#class-GameManager)
+* [class Administration](#class-Administration)
+* [class BlacklistSystem](#class-BlacklistSystem)
+* [class Notification](#class-Notification)
+* [class ChatManager](#class-ChatManager)
+* [class ChatSystem](#class-ChatSystem)
+* [class Commands](#class-Commands)
+* [class PlayerManager](#class-PlayerManager)
+* [class PlayerSystem](#class-PlayerSystem)
+* [class ScoreManager](#class-ScoreManager)
+* [class StatusSystem](#class-StatusSystem)
+* [class TouchedPlayer](#class-TouchedPlayer)
+* [class TimeManager](#class-TimeManager)
+* [class TimerSystem](#class-TimerSystem)
+* [class GameSystem](#class-GameSystem)
+* [명령어](#명령어)
+* [이벤트](#이벤트)
+
+
 ## 초기 설정
+[▲](#목차)[▽](#경기장-초기화)
 ### const ROOMNAME
 `ROOMNAME: String`
 - 서버 이름을 저장합니다
@@ -83,6 +105,7 @@
 ---
 
 ## 경기장 초기화
+[▲](#목차)[△](#초기-설정)[▽](#class-GameManager)
 ### let initStadiums
 `initStadiums(links: Array<String>)`
 - 경기장 데이터베이스를 초기화 합니다
@@ -96,6 +119,7 @@
 ---
 
 ## class GameManager
+[▲](#목차)[△](#초기-설정)[▽](#class-Administration)
 - 게임을 전반적으로 제어합니다
 
 ### constructor
@@ -332,6 +356,7 @@
 ---
 
 ## class Administration
+[▲](#목차)[△](#class-GameManager)[▽](#class-BlacklistSystem)
 - 시스템의 전반적인 권한을 제어합니다
 
 ### constructor
@@ -595,6 +620,7 @@
 ---
 
 ## class BlacklistSystem
+[▲](#목차)[△](#class-Administration)[▽](#class-Notification)
 - 블랙리스트 명단을 제어합니다
 
 ### constructor
@@ -624,6 +650,7 @@
 ---
 
 ## class Notification
+[▲](#목차)[△](#class-BlacklistSystem)[▽](#class-ChatManager)
 - 알림 시스템을 관리하고 처리합니다
 
 ### constructor
@@ -737,6 +764,7 @@
 ---
 
 ## class ChatManager
+[▲](#목차)[△](#class-Notification)[▽](#class-ChatSystem)
 - 전반적인 채팅 시스템을 관리합니다
 
 ### constructor
@@ -921,6 +949,7 @@
 ---
 
 ## class ChatSystem
+[▲](#목차)[△](#class-ChatManager)[▽](#class-Commands)
 - 채팅 시스템을 처리합니다
 
 ### constructor
@@ -978,6 +1007,7 @@
 ---
 
 ## class Commands
+[▲](#목차)[△](#class-ChatSystem)[▽](#class-PlayerManager)
 - 명령어의 기능 수행을 처리합니다
 
 ### constructor
@@ -1368,6 +1398,7 @@
 ---
 
 ## class PlayerManager
+[▲](#목차)[△](#class-Commands)[▽](#class-PlayerSystem)
 - 플레이어의 데이터베이스를 전반적으로 제어합니다
 
 ### constructor
@@ -1525,6 +1556,7 @@
 ---
 
 ## class PlayerSystem
+[▲](#목차)[△](#class-PlayerManager)[▽](#class-ScoreManager)
 - 플레이어의 데이터베이스를 처리합니다
 
 ### constructor
@@ -1689,6 +1721,7 @@
 ---
 
 ## class ScoreManager
+[▲](#목차)[△](#class-PlayerSystem)[▽](#class-StatusSystem)
 - 점수 및 랭킹 데이터베이스를 전반적으로 제어합니다
 
 ### constructor
@@ -1866,6 +1899,7 @@
 ---
 
 ## class StatusSystem
+[▲](#목차)[△](#class-ScoreManager)[▽](#class-TouchedPlayer)
 - 플레이어의 전적 데이터베이스를 처리합니다
 
 ### constructor
@@ -1943,6 +1977,7 @@
 ---
 
 ## class TouchedPlayer
+[▲](#목차)[△](#class-StatusSystem)[▽](#class-TimeManager)
 - 플레이어의 선두 데이터베이스를 처리합니다
 
 ### constructor
@@ -1961,6 +1996,7 @@
 ---
 
 ## class TimeManager
+[▲](#목차)[△](#class-TouchedPlayer)[▽](#class-TimerSystem)
 - 타이머 데이터베이스 및 시간 시스템을 전반적으로 처리합니다
 
 ### constructor
@@ -2067,6 +2103,7 @@
 ---
 
 ## class TimerSystem
+[▲](#목차)[△](#class-TimeManager)[▽](#class-GameSystem)
 - 타이머 데이터베이스를 제어합니다
 
 ### constructor
@@ -2135,6 +2172,7 @@
 ---
 
 ## class GameSystem
+[▲](#목차)[△](#class-TimerSystem)[▽](#명령어)
 - 게임 내부 데이터베이스를 전반적으로 처리합니다
 
 ### constructor
@@ -2339,6 +2377,7 @@
 ---
 
 ## 명령어
+[▲](#목차)[△](#class-GameSystem)[▽](#이벤트)
 - 명령어 입력을 통해 특정 기능을 시스템에서 수행합니다
 - `ChatManager` 클래스의 `onPlayerChat()`가 명령어 입력을 감지하기 위해 이 데이터베이스를 호출합니다
 - `GameManager` 클래스의 `runCommand()`가 이 데이터베이스로부터 기능을 수행할 수 있도록 연결합니다
@@ -2372,6 +2411,7 @@
 ---
 
 ## 이벤트
+[▲](#목차)[△](#명령어)
 ### room.onGameStart
 `onGameStart(byPlayer: PlayerObject)`
 - 경기가 시작되면 호출합니다
