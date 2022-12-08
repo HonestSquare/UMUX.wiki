@@ -1484,7 +1484,7 @@
 - 중복 계정이 존재하지 않는 경우 구문을 종료하고 `false`의 값을 반환합니다
 ```js
 	for(const [k, v] of Object.entries(oldPlayer)){
-		if(!["id", "name", "team", "time", "network", "address",
+		if(!["id", "name", "team", "admin", "time", "network", "address",
 			"isSleep", "detector"
 		].includes(k.replace('_', ''))) newPlayer[k] = v;
 	}
