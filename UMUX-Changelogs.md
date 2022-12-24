@@ -430,3 +430,21 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `PlayerManager` 클래스의 `updateTime()`에서 비효율적인 타이머 설계 수정
 
 </details>
+
+<details><summary>🔧리비전 3</summary>
+
+| 리비전 | 빌드 번호 | 빌드 일자 | 보안 패치 수준 |
+| - | - | - | - |
+| r3 | 1000.2 | 2022.12.23 | 2022.12.01 |
+
+다음과 같은 업데이트 내역이 있습니다.
+- `GameManager` 클래스의 `onTeamVictory()`에서 미참가자의 전적 데이터베이스를 수정하던 문제 해결
+- `Notification` 클래스의 `findSound()`에서 코드 최적화
+- `Notification` 클래스의 `findStyle()`에서 코드 최적화
+- `PlayerManager` 클래스의 `findPlayerListByTeam()`에서 코드 최적화
+- `PlayerManager` 클래스의 `cntPlayers()`에서 코드 최적화
+- `PlayerSystem` 클래스의 `moveTeam()`에서 코드 최적화
+- `TimeManager` 클래스의 `set fmtTime()`에서 코드 최적화
+- `GameSystem` 클래스의 `printMsg()`에서 코드 최적화
+
+</details>
