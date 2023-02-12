@@ -40,10 +40,11 @@
 * [class GameSystem](#class-GameSystem)
 * [명령어](#명령어)
 * [이벤트](#이벤트)
+* [기타](#기타)
 
 
 ## 초기 설정
-[▲](#목차)[▽](#경기장-초기화)
+[ⓘ](#목차)[▽](#경기장-초기화)
 ### const ROOMNAME
 `ROOMNAME: String`
 - 서버 이름을 저장합니다
@@ -105,7 +106,7 @@
 ---
 
 ## 경기장 초기화
-[▲](#목차)[△](#초기-설정)[▽](#class-GameManager)
+[ⓘ](#목차)[△](#초기-설정)[▽](#class-GameManager)
 ### let initStadiums
 `initStadiums(links: Array<String>)`
 - 경기장 데이터베이스를 초기화 합니다
@@ -119,7 +120,7 @@
 ---
 
 ## class GameManager
-[▲](#목차)[△](#초기-설정)[▽](#class-Administration)
+[ⓘ](#목차)[△](#초기-설정)[▽](#class-Administration)
 - 게임을 전반적으로 제어합니다
 
 ### constructor
@@ -356,7 +357,7 @@
 ---
 
 ## class Administration
-[▲](#목차)[△](#class-GameManager)[▽](#class-BlacklistSystem)
+[ⓘ](#목차)[△](#class-GameManager)[▽](#class-BlacklistSystem)
 - 시스템의 전반적인 권한을 제어합니다
 
 ### constructor
@@ -620,7 +621,7 @@
 ---
 
 ## class BlacklistSystem
-[▲](#목차)[△](#class-Administration)[▽](#class-Notification)
+[ⓘ](#목차)[△](#class-Administration)[▽](#class-Notification)
 - 블랙리스트 명단을 제어합니다
 
 ### constructor
@@ -650,7 +651,7 @@
 ---
 
 ## class Notification
-[▲](#목차)[△](#class-BlacklistSystem)[▽](#class-ChatManager)
+[ⓘ](#목차)[△](#class-BlacklistSystem)[▽](#class-ChatManager)
 - 알림 시스템을 관리하고 처리합니다
 
 ### constructor
@@ -764,7 +765,7 @@
 ---
 
 ## class ChatManager
-[▲](#목차)[△](#class-Notification)[▽](#class-ChatSystem)
+[ⓘ](#목차)[△](#class-Notification)[▽](#class-ChatSystem)
 - 전반적인 채팅 시스템을 관리합니다
 
 ### constructor
@@ -949,7 +950,7 @@
 ---
 
 ## class ChatSystem
-[▲](#목차)[△](#class-ChatManager)[▽](#class-Commands)
+[ⓘ](#목차)[△](#class-ChatManager)[▽](#class-Commands)
 - 채팅 시스템을 처리합니다
 
 ### constructor
@@ -1007,7 +1008,7 @@
 ---
 
 ## class Commands
-[▲](#목차)[△](#class-ChatSystem)[▽](#class-PlayerManager)
+[ⓘ](#목차)[△](#class-ChatSystem)[▽](#class-PlayerManager)
 - 명령어의 기능 수행을 처리합니다
 
 ### constructor
@@ -1398,7 +1399,7 @@
 ---
 
 ## class PlayerManager
-[▲](#목차)[△](#class-Commands)[▽](#class-PlayerSystem)
+[ⓘ](#목차)[△](#class-Commands)[▽](#class-PlayerSystem)
 - 플레이어의 데이터베이스를 전반적으로 제어합니다
 
 ### constructor
@@ -1556,7 +1557,7 @@
 ---
 
 ## class PlayerSystem
-[▲](#목차)[△](#class-PlayerManager)[▽](#class-ScoreManager)
+[ⓘ](#목차)[△](#class-PlayerManager)[▽](#class-ScoreManager)
 - 플레이어의 데이터베이스를 처리합니다
 
 ### constructor
@@ -1721,7 +1722,7 @@
 ---
 
 ## class ScoreManager
-[▲](#목차)[△](#class-PlayerSystem)[▽](#class-StatusSystem)
+[ⓘ](#목차)[△](#class-PlayerSystem)[▽](#class-StatusSystem)
 - 점수 및 랭킹 데이터베이스를 전반적으로 제어합니다
 
 ### constructor
@@ -1899,7 +1900,7 @@
 ---
 
 ## class StatusSystem
-[▲](#목차)[△](#class-ScoreManager)[▽](#class-TouchedPlayer)
+[ⓘ](#목차)[△](#class-ScoreManager)[▽](#class-TouchedPlayer)
 - 플레이어의 전적 데이터베이스를 처리합니다
 
 ### constructor
@@ -1977,7 +1978,7 @@
 ---
 
 ## class TouchedPlayer
-[▲](#목차)[△](#class-StatusSystem)[▽](#class-TimeManager)
+[ⓘ](#목차)[△](#class-StatusSystem)[▽](#class-TimeManager)
 - 플레이어의 선두 데이터베이스를 처리합니다
 
 ### constructor
@@ -1996,7 +1997,7 @@
 ---
 
 ## class TimeManager
-[▲](#목차)[△](#class-TouchedPlayer)[▽](#class-TimerSystem)
+[ⓘ](#목차)[△](#class-TouchedPlayer)[▽](#class-TimerSystem)
 - 타이머 데이터베이스 및 시간 시스템을 전반적으로 처리합니다
 
 ### constructor
@@ -2103,7 +2104,7 @@
 ---
 
 ## class TimerSystem
-[▲](#목차)[△](#class-TimeManager)[▽](#class-GameSystem)
+[ⓘ](#목차)[△](#class-TimeManager)[▽](#class-GameSystem)
 - 타이머 데이터베이스를 제어합니다
 
 ### constructor
@@ -2172,7 +2173,7 @@
 ---
 
 ## class GameSystem
-[▲](#목차)[△](#class-TimerSystem)[▽](#명령어)
+[ⓘ](#목차)[△](#class-TimerSystem)[▽](#명령어)
 - 게임 내부 데이터베이스를 전반적으로 처리합니다
 
 ### constructor
@@ -2377,7 +2378,7 @@
 ---
 
 ## 명령어
-[▲](#목차)[△](#class-GameSystem)[▽](#이벤트)
+[ⓘ](#목차)[△](#class-GameSystem)[▽](#이벤트)
 - 명령어 입력을 통해 특정 기능을 시스템에서 수행합니다
 - `ChatManager` 클래스의 `onPlayerChat()`가 명령어 입력을 감지하기 위해 이 데이터베이스를 호출합니다
 - `GameManager` 클래스의 `runCommand()`가 이 데이터베이스로부터 기능을 수행할 수 있도록 연결합니다
@@ -2411,7 +2412,7 @@
 ---
 
 ## 이벤트
-[▲](#목차)[△](#명령어)
+[ⓘ](#목차)[△](#명령어)[▽](#기타)
 ### room.onGameStart
 `onGameStart(byPlayer: PlayerObject)`
 - 경기가 시작되면 호출합니다
@@ -2509,5 +2510,103 @@
 `onTeamVictory(scores: ScoresObject)`
 - 경기 승패가 결정되면 호출합니다
 - `GameManager` 클래스의 `onTeamVictory()`를 호출합니다
+
+---
+
+## 기타
+[ⓘ](#목차)[△](#이벤트)
+
+### 타이머 작성
+```js
+...
+/*** 게임 매니저 클래스 ***/
+class GameManager{
+	...
+	onTeamGoal(team){ 					/* 골 판정 이벤트 */
+		...
+		let goalTimer = TM.addTimer("goal", {
+			EXECUTE : () => {					// 실행 함수
+				let showAvatar = function(s, t, c){
+					...
+					// s: 타이머의 현재 진행 순서
+					// t: 플레이어의 ID
+					// c: 변경할 등번호의 문자(열)
+				}
+				let target = goalTimer.findTimerByName().at(-1);
+				if(target == undefined) return false;
+				let currentOrder = goalTimer.calcCurrentSequence(target._sequence, 2);
+				let totalSequence = goalTimer.calcTotalSequence(target._sequence);
+				showAvatar(currentOrder, goalTimer._player, '⚽');
+				if(PM.isValid(assist)) showAvatar(currentOrder, assist, '👍');
+				if(totalSequence > 5) return goalTimer.clearTimerByName();
+			},
+			TERMINATE : () => {					// 종료 함수
+				PM.resetAvatar(goalTimer._player);
+				if(PM.isValid(assist)) PM.resetAvatar(assist);
+			}
+		}, player, SEC_TO_MS / 2, true, true);
+		...
+	}
+	...
+}
+...
+```
+- 이 타이머는 골 판정 직후부터 일정한 간격의 반복을 몇 초 동안, 득점자/어시스트의 등번호를 변경하는 기능을 수행합니다
+- `goalTimer`의 값은 이 타이머의 데이터베이스를 저장합니다
+> let goalTimer = TM.addTimer("goal", {
+
+```js
+let goalTimer = TM.addTimer("goal", {
+	EXECUTE : () => {		// 실행 함수
+		...
+	},
+	TERMINATE : () => {		// 종료 함수
+		...
+	}
+}, player, SEC_TO_MS / 2, true, true);
+/*
+	(SEC_TO_MS / 2)의 값은 500ms와 같습니다
+*/
+```
+- `EXECUTE` 기능은 타이머가 목표 시간에 도달하면 실행합니다
+	```js
+	EXECUTE : () => {					// 실행 함수
+		let showAvatar = function(s, t, c){
+			...
+			// s: 타이머의 현재 진행 순서
+			// t: 플레이어의 ID
+			// c: 변경할 등번호의 문자(열)
+		}
+		let target = goalTimer.findTimerByName().at(-1);
+		if(target == undefined) return false;
+		let currentOrder = goalTimer.calcCurrentSequence(target._sequence, 2);
+		let totalSequence = goalTimer.calcTotalSequence(target._sequence);
+		showAvatar(currentOrder, goalTimer._player, '⚽');
+		if(PM.isValid(assist)) showAvatar(currentOrder, assist, '👍');
+		if(totalSequence > 5) return goalTimer.clearTimerByName();
+	},
+	```
+  - `target`의 값에 상주 중인 최신 타이머의 데이터베이스를 저장합니다
+  > let target = goalTimer.findTimerByName().at(-1);
+
+  - `currentOrder`의 값에 타이머의 현재 순서를 저장합니다. 여기서는 순서의 최댓값으로 2가 지정되었습니다
+  > let currentOrder = goalTimer.calcCurrentSequence(target._sequence, 2);
+    - 값은 0, 1 중에 하나로 결정됩니다
+  - 누적 진행 순서가 `5`를 초과한 경우 타이머를 삭제합니다
+    - 이때 종료 함수를 실행합니다
+- `TERMINATE` 기능은 `EXECUTE` 실행 직후, 또는 타이머가 종료되는 순간에 실행합니다
+	```js
+	TERMINATE : () => {					// 종료 함수
+		PM.resetAvatar(goalTimer._player);
+		if(PM.isValid(assist)) PM.resetAvatar(assist);
+	}
+	```
+  - 이 타이머의 종료 함수에서는 득점자/어시스트를 타이머 실행 직전의 등번호로 되돌리는 기능을 수행합니다
+  - 종료 함수는 생략할 수 있습니다
+	```js
+	let goalTimer = TM.addTimer("goal", () => {		// 실행 함수만
+		...
+	}, player, SEC_TO_MS / 2, true, true);
+	```
 
 ---
