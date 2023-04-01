@@ -448,3 +448,16 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `GameSystem` 클래스의 `printMsg()`에서 코드 최적화
 
 </details>
+
+<details><summary>🔧리비전 3</summary>
+
+| 리비전 | 빌드 번호 | 빌드 일자 | 보안 패치 수준 |
+| - | - | - | - |
+| r4 | 1000.4 | 2022.03.31 | 2022.12.01 |
+
+다음과 같은 업데이트 내역이 있습니다.
+- `ChatManager` 클래스의 `hasForbiddenWord()`에서 코드 최적화
+- `ChatManager` 클래스의 `lockPrivateChat()`에서 잘못된 문구 수정
+- `PlayerManager` 클래스의 `updateTime()`에서 코드 최적화
+
+</details>
