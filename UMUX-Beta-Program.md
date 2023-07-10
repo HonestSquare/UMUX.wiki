@@ -24,30 +24,37 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 </details>
 
 ## 3. UMUX 버전 표기
-> NC.info("시스템", DESCRIPTION + newLine + "릴리스 날짜: " + SYS._releaseDate + ' | ' + SYS.showInfo(), null, "!link");
+```js
+...
+class GameSystem{
+	...
+	findInfo(){
+		return NC.fmtStr([["서버 버전: %d", "UMUX 버전: %d", "UMUX 보안 패치 수준: %d"
+			].join(" | "), "Powered by UMUX"].join(newLine), [this.verRoom, this.verUMUX, this.scrPtcLvl]);
+	}
+	...
+}
+...
+```
 
 
 ## 4. UMUX Beta Program임을 확인할 수 있게 방제에도 표기
 아래는 예시입니다. 
-> const ROOMNAME = "[UMBP] 핫휴 3ㄷ3"
+> const ROOMNAME = "[UMBP] 핫휴 3ㄷ3";
 
-> const ROOMNAME = "[UMUX BETA] 핫휴 3ㄷ3"
+> const ROOMNAME = "[UMUX BETA] 핫휴 3ㄷ3";
 
-
-## 5. `_isDev`의 값은 항상 `true`로 설정해두기
-> new GameSystem(\"v10.0\", \"2022.09.30\", >>>true<<<, false, false);
-
-## 6. 기타
+## 5. 기타
 그 외 기타 사항 및 라이센스는 [여기서](https://github.com/HonestSquare/UMUX/blob/master/LICENCE) 확인하십시오.
 
 
-# 7. 목록
-## 7-1. UMUX A
+# 6. 목록
+## 6-1. UMUX A
 
 * UMBP 미실시 버전입니다.
 
-## 7-2. UMUX B
-### 7-2-1. Beta 1
+## 6-2. UMUX B
+### 6-2-1. Beta 1
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.09.21 | [Beta 1](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t1))(2.0.0_t1) |
@@ -70,7 +77,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 가독성 개선
 </details>
 
-### 7-2-2. Beta 2
+### 6-2-2. Beta 2
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.11.17 | [Beta 2](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t2))(2.0.0_t2) |
@@ -89,7 +96,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 보안 개선
 </details>
 
-### 7-2-3. Beta 3
+### 6-2-3. Beta 3
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.11.30 | [Beta 3](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t3))(2.0.0_t3) 
@@ -106,7 +113,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 간간히 퇴장 기록이 남지 않았던 문제 개선
 </details>
 
-### 7-2-4. Beta 4
+### 6-2-4. Beta 4
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.12.12 | [Beta 4](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t4))(2.0.0_t4) |
@@ -124,7 +131,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-### 7-2-5. Beta 5
+### 6-2-5. Beta 5
 | 릴리스 날짜 | 단계(상세 버전) |
 | --- | --- |
 | 2019.12.22 | [Beta 5](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(2.0.0_t5))(2.0.0_t5) |
@@ -147,7 +154,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-## 7-3. UMUX C
+## 6-3. UMUX C
 
 | 빌드 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
@@ -170,7 +177,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 | 2020.09.21 | 9 | [Dev 5](https://github.com/HonestSquare/UMUX/blob/master/UMUX%20BOT%20BETA(apiLev_9))(3.0_d5) |
 
 
-### 7-3-1. Beta 1
+### 6-3-1. Beta 1
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2020.10.02 | 9 | [Beta 1](https://github.com/HonestSquare/UMUX/blob/master/UMBP/UMUX%20BOT%20BETA(apiLev_9).js)(3.0_b1) |
@@ -202,7 +209,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-### 7-3-2. Beta 2
+### 6-3-2. Beta 2
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2020.11.01 | 9 | [Beta 2]()(3.0_b2) |
@@ -223,7 +230,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-### 7-3-3. Beta 3
+### 6-3-3. Beta 3
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2020.11.30 | 9 | [Beta 3]()(3.0_b3) |
@@ -244,7 +251,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-### 7-3-4. Beta 4
+### 6-3-4. Beta 4
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2020.12.31 | 9 | [Beta 4]()(3.0_b4) |
@@ -259,7 +266,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-## 7-4. UMUX D
+## 6-4. UMUX D
 | 빌드 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2021.11.28 | 10 | Dev 1(4.0_d1) |
@@ -292,7 +299,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 | --- | --- | --- |
 | 2022.05.31 | 10 | Dev 13(4.0_d13) |
 
-### 7-4-1. Beta 1
+### 6-4-1. Beta 1
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.06.01 | 10 | [Beta 1](https://github.com/HonestSquare/UMUX/tree/4c7d41dfd4100a4ec451ad0e53b73d1681a73dc6/UMBP)(4.0_b1) |
@@ -320,7 +327,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-### 7-4-2. Beta 2
+### 6-4-2. Beta 2
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.06.13 | 10 | [Beta 2](https://github.com/HonestSquare/UMUX/tree/4c7d41dfd4100a4ec451ad0e53b73d1681a73dc6/UMBP)(4.0_b2) |
@@ -335,7 +342,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-### 7-4-3. Beta 3
+### 6-4-3. Beta 3
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.06.27 | 10 | [Beta 3](https://github.com/HonestSquare/UMUX/tree/4c7d41dfd4100a4ec451ad0e53b73d1681a73dc6/UMBP)(4.0_b3) |
@@ -348,7 +355,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-### 7-4-4. Beta 4
+### 6-4-4. Beta 4
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.07.17 | 10 | [Beta 4](https://github.com/HonestSquare/UMUX/tree/4c7d41dfd4100a4ec451ad0e53b73d1681a73dc6/UMBP)(4.0_b4) |
@@ -365,7 +372,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-### 7-4-5. Beta 5
+### 6-4-5. Beta 5
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.07.31 | 10 | [Beta 5](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b5.js)(4.0_b5) |
@@ -384,7 +391,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 코드 가독성 개선
 </details>
 
-### 7-4-6. Beta 6
+### 6-4-6. Beta 6
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.08.11 | 10 | [Beta 6](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b6.js)(4.0_b6) |
@@ -402,7 +409,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 </details>
 
 
-### 7-4-7. Beta 7
+### 6-4-7. Beta 7
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.08.23 | 10 | [Beta 7](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b7.js)(4.0_b7) |
@@ -418,7 +425,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 </details>
 
 
-### 7-4-7. Beta 8
+### 6-4-8. Beta 8
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.08.29 | 10 | [Beta 8](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b8.js)(4.0_b8) |
@@ -433,7 +440,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 </details>
 
 
-### 7-4-9. Beta 9
+### 6-4-9. Beta 9
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.09.05 | 10 | [Beta 9](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b9.js)(4.0_b9) |
@@ -449,7 +456,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 </details>
 
 
-### 7-4-10. Beta 10
+### 6-4-10. Beta 10
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.09.19 | 10 | [Beta 10](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b10.js)(4.0_b10) |
@@ -470,7 +477,7 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 
 
 
-### 7-4-11. Beta 11
+### 6-4-11. Beta 11
 | 릴리스 날짜 | API 레벨 | 단계(상세 버전) |
 | --- | --- | --- |
 | 2022.09.30 | 10 | [Beta 11](https://github.com/HonestSquare/UMUX/blob/UMBP_D/UMBP/UMUX_lev10_b11.js)(4.0_b11) |
@@ -485,5 +492,44 @@ UMUX Beta Program(이하 UMBP)은 UMUX를 보다 빠르게 신버전을 체험�
 - 유니폼 명령어 구조 개선
 - 채팅 명령어 구조 개선
 - 플레이어 전적/순위/점수 명령어 구조 개선
+- 코드 가독성 개선
+</details>
+
+## 6-5. UMUX E
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) | 빌드 번호 |
+|---|---|---|---|
+| 2023.04.01 | 11 | Dev 1(5.0_d1) | 1001 |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) | 빌드 번호 |
+|---|---|---|---|
+| 2023.05.14 | 11 | Dev 1(5.0_d2) | 1007 |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) | 빌드 번호 |
+|---|---|---|---|
+| 2023.05.20 | 11 | Dev 1(5.0_d3) | 1009 |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) | 빌드 번호 |
+|---|---|---|---|
+| 2023.06.21 | 11 | Dev 1(5.0_d4) | 1013 |
+
+| 빌드 날짜 | API 레벨 | 단계(상세 버전) | 빌드 번호 |
+|---|---|---|---|
+| 2023.07.02 | 11 | Dev 1(5.0_d5) | 1024 |
+
+### 6-5-1. Beta 1
+| 릴리스 날짜 | API 레벨 | 단계(상세 버전) | 빌드 번호 |
+|---|---|---|---|
+| 2023.07.11 | 11 | [Beta 1(5.0_b1)](https://raw.githubusercontent.com/HonestSquare/UMUX/UMBP_E/UMBP/UMUX_lev11_b1.js) | 1035 |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
+- 명령어 시스템 추가
+- 오류 시스템 추가
+- 로그 시스템 추가
+- 데모 모드에서 개발자 모드로 명칭 변경
+- 블랙리스트 시스템 개선
+- 좌석 UI 개선
+- 로그 입력창 가독성 개선
+- GUI 사용성 개선
 - 코드 가독성 개선
 </details>
