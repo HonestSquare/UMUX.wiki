@@ -584,4 +584,20 @@ class GameSystem{
 - 팀 채팅 알고리즘 개선
 - 코드 가독성 개선
 
+### 6-5-4. Beta 4
+| 릴리스 날짜 | API 레벨 | 단계(상세 버전) | 빌드 번호 |
+|---|---|---|---|
+| 2023.08.19 | 11 | [Beta 3(5.0_b4)](https://raw.githubusercontent.com/HonestSquare/UMUX/UMBP_E/UMBP/UMUX_lev11_b4.js) | 1058 |
+<details>
+    <summary>다음과 같은 기능 추가 및 변동 사항이 있습니다.</summary>
+
+- 정수 배열 반환 함수 추가
+- 금지어 데이터베이스 구조 개선
+- 금지어 우회 문자 처리 구조 개선
+- 게임 시스템 구조 개선
+- 계정 갱신 시스템 개선
+- 문자열 치환 알고리즘 개선
+- 명령어 데이터베이스 개선
+- 코드 가독성 개선
+
 </details>
