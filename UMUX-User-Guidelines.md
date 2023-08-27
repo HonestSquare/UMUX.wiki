@@ -1,6 +1,6 @@
 # 개요
 * UMUX 사용자 가이드라인입니다.
-* v1.10
+* v1.20
 
 | 기호 | 설명 | 비고 |
 | --- | --- | --- |
@@ -23,6 +23,12 @@
 		return NC.fmtStr([["서버 버전: %d", "UMUX 버전: %d", "UMUX 보안 패치 수준: %d"
 		].join(" | "), "Powered by UMUX"].join(newLine), [this._versionRoom, this._versionUMUX, this._securityPatchLevel]);
 	}
+
+	// 5.0
+	findInfo(){
+		return NC.fmtStr([["서버 버전: %1", "%0 버전: %2", "%0 보안 패치 수준: %3"
+		].join(" | "), "Powered by %0"].join(newLine), ["UMUX", this.verRoom, this.verUMUX, this.scrPtcLvl]);
+	}
 ```
 
 
@@ -40,7 +46,7 @@
 - 소스 코드에 이미 작성된 클래스 또는 메서드, 변수의 이름은 변형하지 말아야 합니다.
 
 ```js
-	// 4.0
+	// 5.0
 	const CS 	= new ChatManager(
 		...
 	);
@@ -54,11 +60,11 @@
 ##### 2-2-1-2. 추가 객체 대입
 - 단 임의로 생성한 객체의 대입은 허용합니다.
 ```js
-	// 4.0
+	// 5.0
 	const CS 	= new ChatManager(
 		...
 	);
-	// TEST라는 상수를 선언과 동시에 CS로 초기화 합니다
+	// TEST 상수를 선언과 동시에 CS로 초기화 합니다
 	const TEST = CS;
 ```
 
@@ -92,6 +98,7 @@
 - UMUX의 시스템 영역이므로 임의로 버전명을 변경하거나 변형하지 마십시오.
 ### 5-2. ▲보안 패치 수준
 - ▲UMUX의 시스템 영역이므로 절대 임의로 수준명을 변경하거나 변형하지 마십시오.
+### 5-2-1. △업데이트(API 레벨 10 이전)
 - △서버 및 보안 최적화 개선을 위해 가능하면 최신 보안 패치를 적용하는 게 좋습니다.
 
 ## 6. 기타
