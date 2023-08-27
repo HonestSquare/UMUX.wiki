@@ -11,3 +11,5 @@
 * [[레벨 9(3.0.0)|https://github.com/HonestSquare/UMUX/wiki/UMUX-Reference_9]]
 ## UMUX D
 * [[레벨 10(4.0)|https://github.com/HonestSquare/UMUX/wiki/UMUX-Reference_10]]
+## UMUX E
+* 레벨 11(5.0) - 2023년 10월 중 공개 예정
