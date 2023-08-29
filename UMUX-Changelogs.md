@@ -542,4 +542,20 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - 플레이어 응답 이벤트 구조 개선
 - 코드 가독성 개선
 
-</details></details>
+</details><details><summary>🔧리비전 2</summary>
+
+| 리비전 | 빌드 번호 | 빌드 일자 | 보안 패치 수준 |
+| - | - | - | - |
+| r2 | 1075.8292 | 2023.08.29 | 2023.09.01 |
+
+다음과 같은 업데이트 내역이 있습니다.
+- `GameManager` 클래스의 `onPlayerJoin()`에서 잘못된 문구 수정
+- `ChatManager` 클래스의 `sendEmojiChat()`에서 의도된 설계대로 동작되지 않던 문제 수정
+- `CommandManager` 클래스의 `comAfk()`에서 의도된 설계대로 동작되지 않던 문제 수정
+- `CommandManager` 클래스의 `findCommandTypeByNumber()`에서 오작성 주석 제거
+- `PlayerManager` 클래스의 `findPlayerListByTeam()`에서 코드 최적화
+- `PlayerSystem` 클래스의 `addSleepList()`에서 코드 최적화
+- `PlayerSystem` 클래스의 `deleteSleepList()`에서 코드 최적화
+- `GameSystem` 클래스의 `hasInRange()`에서 코드 최적화
+
+</details>
