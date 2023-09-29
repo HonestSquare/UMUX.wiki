@@ -558,4 +558,14 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `PlayerSystem` 클래스의 `deleteSleepList()`에서 코드 최적화
 - `GameSystem` 클래스의 `hasInRange()`에서 코드 최적화
 
+</details><details><summary>🔧리비전 3</summary>
+
+| 리비전 | 빌드 번호 | 빌드 일자 | 보안 패치 수준 |
+| - | - | - | - |
+| r3 | 1075.9271 | 2023.09.29 | 2023.09.01 |
+
+다음과 같은 업데이트 내역이 있습니다.
+- `initStadiums()`에서 의도된 설계대로 동작되지 않던 문제 수정
+- `NotificationManager` 클래스의 `#send()`에서 의도된 설계대로 동작되지 않던 문제 수정
+
 </details>
