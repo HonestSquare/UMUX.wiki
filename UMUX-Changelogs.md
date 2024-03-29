@@ -568,4 +568,15 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `initStadiums()`에서 의도된 설계대로 동작되지 않던 문제 수정
 - `NotificationManager` 클래스의 `#send()`에서 의도된 설계대로 동작되지 않던 문제 수정
 
+</details><details><summary>🔧리비전 4</summary>
+
+| 리비전 | 빌드 번호 | 빌드 일자 | 보안 패치 수준 |
+| - | - | - | - |
+| r4 | 1075.14270 | 2024.03.29 | 2023.09.01 |
+
+다음과 같은 업데이트 내역이 있습니다.
+- `LANG_CODE`의 기본 값 변경
+- `NotificationSystem` 클래스의 `out()`에서 매개변수 `sound`의 값에 따라 기능이 작동하도록 설계 수정
+- `ChatManager` 클래스의 `setter maxFwdCount()`에서 매개변수 `limit`에 따른 수정 값이 `#maxForbiddenWordCount`에 반영되지 않던 문제 수정
+
 </details>
