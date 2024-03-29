@@ -1,8 +1,20 @@
 # 개요
 * UMUX의 각종 소식들을 전달하는 문서입니다.
-* UMUX의 버전별 업데이트 상세 내역은 [[여기를 열람|https://github.com/HonestSquare/UMUX/wiki/UMUX-Changelogs]]하십시오.
+* UMUX의 업데이트 및 리비전 수정 내역은 [[여기를 열람|https://github.com/HonestSquare/UMUX/wiki/UMUX-Changelogs]]하십시오.
 
 # 본문
+<details>
+    <summary>2024년</summary>
+<H2> 3월
+ <H3> 03/29
+  <H4>마이너 업데이트가 배포되었습니다.
+
+| API 레벨(버전) | 빌드 번호 | 업데이트 내역 |
+| - | - | - |
+| 11(5.0) | 1075.14270 | 버그 수정 |
+
+</details>
+
 <details>
     <summary>2023년</summary>
 <H2> 9월
