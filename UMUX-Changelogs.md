@@ -601,6 +601,7 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `Administration` 클래스의 `onPlayerAdminChange()`에서 코드 최적화
 - `Administration` 클래스의 `setter allowJoin()`에서 오기입 수정
 - `Administration` 클래스의 `initBlacklist()`에서 등록 사유에 관한 설계 수정
+- `ChatManager` 클래스의 `isWhiteSpace()`에서 코드 최적화
 - `ChatManager` 클래스의 `hasForbiddenWord()`에서 코드 최적화
 - `CommandManager` 클래스의 `infoStats()`에서 코드 최적화
 - `PlayerManager` 클래스의 `enableSleepMode()`에서 코드 최적화
