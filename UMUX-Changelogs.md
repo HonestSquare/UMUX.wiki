@@ -589,5 +589,20 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `LANG_CODE`의 기본 값 변경
 - `NotificationSystem` 클래스의 `out()`에서 매개변수 `sound`의 값에 따라 기능이 작동하도록 설계 수정
 - `ChatManager` 클래스의 `setter maxFwdCount()`에서 매개변수 `limit`에 따른 수정 값이 `#maxForbiddenWordCount`에 반영되지 않던 문제 수정
+</details><details><summary>🔧리비전 5</summary>
+
+| 리비전 | 빌드 번호 | 빌드 일자 | 보안 패치 수준 |
+| - | - | - | - |
+| r5 | 1075.16010 | 2024.08.02 | 2024.05.15 |
+
+다음과 같은 업데이트 내역이 있습니다.
+- `GameManager` 클래스의 `onGameUnpause()`에서 코드 최적화
+- `Administration` 클래스의 생성자에서 코드 최적화
+- `Administration` 클래스의 `onPlayerAdminChange()`에서 코드 최적화
+- `Administration` 클래스의 `setter allowJoin()`에서 오기입 수정
+- `Administration` 클래스의 `initBlacklist()`에서 등록 사유에 관한 설계 수정
+- `ChatManager` 클래스의 `hasForbiddenWord()`에서 코드 최적화
+- `CommandManager` 클래스의 `infoStats()`에서 코드 최적화
+- `PlayerManager` 클래스의 `enableSleepMode()`에서 코드 최적화
 
 </details>
