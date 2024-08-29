@@ -597,6 +597,7 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 
 다음과 같은 업데이트 내역이 있습니다.
 - `GameManager` 클래스의 `onGameUnpause()`에서 코드 최적화
+- `BlacklistSystem` 클래스의 `setter name()` 추가
 - `Administration` 클래스의 생성자에서 코드 최적화
 - `Administration` 클래스의 `onPlayerAdminChange()`에서 코드 최적화
 - `Administration` 클래스의 `setter allowJoin()`에서 오기입 수정
