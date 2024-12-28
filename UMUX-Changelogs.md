@@ -607,4 +607,16 @@ UMUX 최초 버전입니다. 다음과 같은 기능을 지원합니다.
 - `CommandManager` 클래스의 `infoStats()`에서 코드 최적화
 - `PlayerManager` 클래스의 `enableSleepMode()`에서 코드 최적화
 
+</details><details><summary>🔧리비전 6</summary>
+
+| 리비전 | 빌드 번호 | 빌드 일자 | 보안 패치 수준 |
+| - | - | - | - |
+| r6 | 1075.16570 | 2024.12.28 | 2024.08.15 |
+
+다음과 같은 업데이트 내역이 있습니다.
+- `Administration` 클래스의 `addBlacklistByPlayer()`에서 등록 설계 수정
+- `NotificationManager` 클래스의 `#send()`에서 오기입 수정
+- `NotificationManager` 클래스의 `showNotiHistory()`에서 출력 설계 수정
+- `CommandManager` 클래스의 `infoMaps()`에서 오기입 수정
+
 </details>
