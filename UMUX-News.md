@@ -3,6 +3,18 @@
 * UMUX의 업데이트 및 리비전 수정 내역은 [[여기를 열람|https://github.com/HonestSquare/UMUX/wiki/UMUX-Changelogs]]하십시오.
 
 # 본문
+
+<details>
+    <summary>2025년</summary>
+<H2> 1월
+ <H3> 01/29
+  <H4>보안 패치가 배포되었습니다.
+
+| API 레벨(버전) | 보안 패치 날짜 | 빌드 날짜 |
+| - | - | - |
+| 11(5.0) | 2025.02.01 | 2024.01.29 |
+</details>
+
 <details>
     <summary>2024년</summary>
 <H2> 12월
