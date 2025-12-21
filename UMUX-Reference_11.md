@@ -896,23 +896,40 @@
 ### findWinner(scores)
 
 ### addTouchedList(player)
+- 선두자를 추가합니다
 
 ### updateAccount(op, np)
+- 계정 전적을 동기화 합니다
 ### updateGoals(team)
+- 득점 골을 갱신합니다
 ### updateTouchedList(target)
+- 선두자를 갱신합니다
 			
 ### clearRankListByPlayer(player)
 ### clearTouchedList()
 ### clearTouchedListByPlayer(player)
 
 ### sendRanking(target, player)
+- 전적 메시지를 전송합니다
 
 ### calcDistance(a, b)
+- 두 오브젝트 간의 거리를 계산합니다
+
 ### calcGoalsByTeam(team)
+- 경기 득점 골을 계산합니다
+
 ### calcGravityVector(target)
+- 중력 벡터를 계산합니다
+
 ### calcPosition(target)
+- 좌표를 계산합니다
+
 ### calcSpeedVector(target)
+- 속도 벡터를 계산합니다
+
 ### calcTotalGoalsByTeam(team)
+- 누적된 득점 골을 계산합니다
+
 ---
 ## Class StatusSystem
 [ⓘ](#목차)[△](#class-ScoreManager)[▽](#class-TouchedPlayer)
@@ -1278,38 +1295,64 @@
 
 ### set stpTime(v)
 ### set isDevMode(v)
+-
 
 ### onClickBtnSendLog()
+- 로그 전송 버튼 및 클릭 이벤트를 처리합니다
 ### onKeyDownLogInput(e)
+- 로그 입력 이벤트를 처리합니다
 
 ### initAttributeColors(obj, colBg, colText, colShd, str, isGradient, brd)
+- 객체 색상을 초기화 합니다
 ### initAttributeId(obj, cssName, id)
+- 객체 ID를 초기화 합니다
+
 ### initCssClass(elm, str)
+- CSS 클래스를 초기화 합니다
+
 ### initElement(tag, id, cssName)
+- 요소를 초기화 합니다
+
 ### initDashboard()
+- 대시보드를 초기화 합니다
 ### initSystem(url)
+- 시스텡을 초기화 합니다
 
 ### hasInRange(num, min, max, excludeMin)
+- 실수가 특정 범위에 포함하는지 처리합니다
+
 ### findInfo()
+- UMUX 및 시스템 정보를 출력합니다
 	
 ### addEventInput(obj, ev)
+- 클릭 이벤트를 추가합니다
 ### addDashboardEle(pe, ce)
+- 대시보드에 자식 객체를 추가합니다
 ### addPlayerById(player)
-
+- 대시보드에서 특정 플레이어의 데이터베이스를 추가합니다
 ### updateDashboard()
+- 대시보드의 전체 데이터베이스를 갱신합니다
 ### updatePlayerById(player)
-
+- 대시보드에서 특정 플레이어의 데이터베이스를 갱신합니다
 ### clearPlayerById(player)
-
+- 대시보드에서 특정 플레이어의 데이터베이스를 제거합니다
 ### showPlayerInfo(player, type)
-	
+- 플레이어의 정보를 반환합니다
 ### enableDevMode(bool)
+- 개발자 모드를 설정합니다
 ### enableRecaptcha(isActive, player)
+- Recaptcha를 설정합니다
 ### fillLine(num, line)
+- 실수를 특정 자릿수에 맞춥니다
 ### generateNumberArray(max, min, multiple)
+- 정수 배열을 생성합니다
 ### lockPassword(bool)
+- 비밀번호를 고정합니다
 ### pickRandomNumber(num, min, multiple)
+- 임의의 실수를 생성합니다
 ### printMsg(msg, targets, ...replace)
+- 시스템 메시지를 출력합니다
+
 ---
 ## Class LogManager
 [ⓘ](#목차)[△](#class-GameSystem)[▽](#class-LogSystem)
